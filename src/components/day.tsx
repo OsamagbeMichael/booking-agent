@@ -76,7 +76,7 @@ export function Day({ first, started, children }: { first: World; started: boole
     <main>
       <Poster cutting={busy}>
         <p className="text-2xl leading-tight font-bold text-balance md:text-[max(1.1rem,2.15vw)]">Mira’s chair is empty from 10:30 to 1:00.</p>
-        <p className="text-2xl leading-tight md:text-[max(1.1rem,2.15vw)]">Nine people are waiting. Who fits?</p>
+        <p className="text-2xl leading-tight md:text-[max(1.1rem,2.15vw)]">An AI agent finds who can take it.</p>
         <button type="button" className="btn btn-main mt-5 min-h-14 w-full text-xl md:mt-[1.6vw] md:w-auto md:px-[2.2vw] md:py-[1vw] md:text-[max(1.1rem,1.7vw)]" disabled={busy} onClick={() => act({ do: 'start' })}>{busy ? 'Opening the salon' : 'Find someone for 10:30'}</button>
         <p className="mt-3 font-bold md:text-[max(0.95rem,1.2vw)] md:whitespace-nowrap">This is a demo business I created. The system is real. Try it.</p>
         {failed}
