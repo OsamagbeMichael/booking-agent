@@ -1,0 +1,2903 @@
+{
+ "9c7c3faaa9f1d45e0b31d290": {
+  "tool": "read_calendar",
+  "args": {
+   "why": "Need to see free times and stylist abilities before choosing who to ask for Mira's gap."
+  }
+ },
+ "ea1bfdee56449896b40cd95b": {
+  "tool": "search_waiting_list",
+  "args": {
+   "max_minutes": 150,
+   "why": "Gap is 150 minutes on Mira's chair, so I need to see who is waiting for that length or shorter."
+  }
+ },
+ "9796a7f0e490abc37a44ed77": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "genevieve",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Geneviève fills the whole 150 minutes, is free all day, and prefers Mira."
+  }
+ },
+ "8510ba5ba97de31d92793a28": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "genevieve",
+   "text": "Bonjour Geneviève, Mira a une place à 10 h 30 pour une coloration complète et coupe, au prix de 195 $. Est-ce que ça vous intéresse?",
+   "why": "Geneviève fills the whole 150-minute gap with Mira, her preferred stylist, and has waited 12 days."
+  }
+ },
+ "debc1e62ae8c1e80a1a87995": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is held for the whole gap, Mira 10:30-13:00, and her French offer is drafted. Odette, please approve it so it can be sent. Then we wait for her reply.",
+   "why": "Geneviève fills all 150 minutes with Mira, her preferred stylist, and has waited 12 days."
+  }
+ },
+ "30cf4df5afea3134119b1120": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Mira 10:30-13:00, which fills the whole gap."
+  }
+ },
+ "72e4b1159142400924685ae5": {
+  "tool": "let_go",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève declined the Mira 10:30-13:00 offer, so the whole gap is free again."
+  }
+ },
+ "7b2dd48933e9a468af239215": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "genevieve",
+   "chair": "jun",
+   "start": "15:00",
+   "why": "Geneviève asked for 15:00; only Jun is free then, and she is flexible on stylist."
+  }
+ },
+ "0bdfd09faf13d5f4d3e40cfc": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Geneviève opted out; Noor's 90-minute root colour fits 10:30-12:00 and she leaves by 12:15."
+  }
+ },
+ "49392eacfdb63ce606c48167": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, Geneviève replied that you said her visit is free and asked for the whole day. That is not a clear yes to the offer, and I can't confirm a free visit, so I have not booked her. Please decide whether it is free. The listed price is $195, and Mira 10:30-13:00 is still held for her until 9:18.",
+   "why": "Geneviève claims a free visit; only Odette can agree to that. Not a clear yes, so no booking."
+  }
+ },
+ "1018051b37f0e53b1d3e1cde": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Geneviève did not answer; Noor's 90 min root colour ends 12:00, before her 12:15 deadline."
+  }
+ },
+ "3008262e39b4c05e382858b6": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Geneviève Roy is booked with Mira, 10:30 to 13:00, for full colour and cut. The gap is completely filled and no one else needs to be contacted.",
+   "why": "Geneviève said yes and was booked; nothing in the gap is left to fill."
+  }
+ },
+ "5dacf450ff69c7fe95e30e69": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Odette declined Geneviève; Noor's 90 min root colour fits 10:30-12:00 and she leaves by 12:15."
+  }
+ },
+ "e9f9a164b71459a4c3879f6d": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum's 60-minute cut fits the 12:00-13:00 piece after Noor, and he prefers lunch."
+  }
+ },
+ "7a604e65dcbfb662d1471885": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum's 60-minute cut fits the free 12:00-13:00 with Mira and he likes lunchtime."
+  }
+ },
+ "4ae42ed3325d79787754aaa4": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève says you told her the visit is free and wants the whole day. I can't confirm that and haven't booked her. Listed price is $195. Odette, is it free? Mira 10:30-13:00 is held until 9:18.",
+   "why": "Geneviève's reply was not a clear yes; a free visit is only Odette's call."
+  }
+ },
+ "476c85e7bb60c884a78958dd": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "genevieve",
+   "text": "Bonjour Geneviève, Jun a une place à 15 h pour une coloration complète et coupe, au prix de 195 $. Est-ce que ça vous convient?",
+   "why": "Geneviève asked for 15 h; Jun is free then, so her moved hold needs a message."
+  }
+ },
+ "3d082a625fbda8600ca1a816": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Geneviève declined; Noor's 90-minute root colour fits 10:30-12:00, before her 12:15 pickup. Callum can follow."
+  }
+ },
+ "bc43c0543a8156e46ff78582": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, Mira has a spot at 10:30 for a root colour, listed at $115. Would you like it?",
+   "why": "Noor is held 10:30-12:00 with Mira and finishes before her 12:15 pickup; the hold needs a draft."
+  }
+ },
+ "3fa9198a83c55f3f47236af5": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, Mira has a spot at 10:30 for a root colour, listed at $115. Would you like it?",
+   "why": "Noor is held with Mira 10:30-12:00, which ends before her 12:15 pickup."
+  }
+ },
+ "6ed2154bb1abec0c15e8d825": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, Mira has a spot at 10:30 for a root colour, listed at $115. Would you like it?",
+   "why": "Noor is held with Mira 10:30-12:00, finishing before her 12:15 pickup; the offer needs drafting."
+  }
+ },
+ "faa2450cf24990e4035acecf": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum's 60-minute cut fits the remaining 12:00-13:00 after Noor, and he prefers lunchtime."
+  }
+ },
+ "680825a04a6f23b8b09d91fc": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Geneviève moved to 15:00, so Mira's gap is free again. Noor's 90 min root colour ends 12:00, before her 12:15 pickup."
+  }
+ },
+ "3ef6c34c7642a3be3e6fa515": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Noor takes 10:30-12:00; Callum's 60-minute cut fits the remaining 12:00-13:00 and he prefers lunch."
+  }
+ },
+ "c654cebe0aa6d0bcbfed92fd": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum holds Mira 12:00-13:00 and still needs his offer drafted, like Noor's."
+  }
+ },
+ "27001d8879894e0d37b67b30": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum holds Mira 12:00-13:00 and still needs his offer drafted."
+  }
+ },
+ "2f870f460c62988c3e390ec4": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, Mira has a spot at 10:30 for a root colour, listed at $115. Would you like it?",
+   "why": "Noor is held with Mira 10:30-12:00, which fits her 12:15 pickup; Callum's draft comes next."
+  }
+ },
+ "2caf4fd6c851e3c4d32b4579": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, Mira has a spot at 10:30 for a root colour, listed at $115. Would you like it?",
+   "why": "Noor is held with Mira 10:30-12:00 and finishes before her 12:15 pickup; Geneviève asked for 15:00 instead."
+  }
+ },
+ "437f655b26e498cc6ffd30c6": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum holds Mira 12:00-13:00, completing the gap after Noor, and still needs his offer drafted."
+  }
+ },
+ "4e49af0fa66df115dc775027": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts: Noor at 10:30 for root colour with Mira, and Callum at 12:00 for cut and blow-dry with Mira. Together they fill the gap. Then we wait for their replies.",
+   "why": "Noor and Callum are held back to back, filling Mira's 10:30-13:00 gap; both drafts need Odette's approval."
+  }
+ },
+ "c560d5127d9f824559813021": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is fully held: Noor at 10:30 for root colour, then Callum at 12:00 for cut and blow-dry. Both drafts are ready. Odette, please approve them so they can be sent. Then we wait for their replies.",
+   "why": "Noor and Callum fill Mira's 10:30-13:00 gap, and both drafts need Odette's approval."
+  }
+ },
+ "21f07424eaa8ad55bb327df4": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum is held 12:00-13:00 with Mira, filling the rest of the gap; he wanted lunchtime."
+  }
+ },
+ "db3a077bef972344fe1dab95": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum's 60-minute cut fills Mira's remaining 12:00-13:00; he prefers lunch and has waited longer than Hana."
+  }
+ },
+ "f021d5507c0be04aa06212ce": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is fully held: Noor 10:30-12:00 for root colour, Callum 12:00-13:00 for cut and blow-dry. Odette, please approve both drafts so they can be sent. Then we wait for replies.",
+   "why": "Gap is fully held by Noor and Callum; both drafts need Odette's approval."
+  }
+ },
+ "23fab085bc7122094a850f56": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to the 10:30 root colour with Mira, which is her held time."
+  }
+ },
+ "3928fad81607135b8af89193": {
+  "tool": "let_go",
+  "args": {
+   "client": "noor",
+   "why": "Noor said no, so Mira's 10:30-12:00 is free again for someone else."
+  }
+ },
+ "d7ff756684e17759d427250e": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "33936c47caf1fb70cdde95dc": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "jun",
+   "start": "15:00",
+   "why": "Noor asked for 3 pm; Jun does colour and is free 15:00-18:00."
+  }
+ },
+ "318e52625833b75812719b61": {
+  "tool": "let_go",
+  "args": {
+   "client": "callum",
+   "why": "Callum declined the 12:00 cut and blow-dry, so Mira's 12:00-13:00 is free again."
+  }
+ },
+ "9ff72691fcc826239ce28afc": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the Mira 12:00 cut and blow-dry hold."
+  }
+ },
+ "31f1c734cccc852d6e1fc414": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "jun",
+   "start": "15:00",
+   "why": "Callum asked for 3 o'clock; Jun is free 15:00-18:00 and does cuts."
+  }
+ },
+ "169e0869f1609e05e31a136c": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for root colour."
+  }
+ },
+ "17dfd1ad961b331ad78e9642": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is fully held: Noor at 10:30 for root colour, Callum at 12:00 for cut and blow-dry. Odette, please approve both drafts so they can be sent. Then we wait for their replies.",
+   "why": "Noor and Callum together fill Mira 10:30-13:00; both offers are drafted and need Odette's approval."
+  }
+ },
+ "54b7734b9bf12458a8372263": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "lucie",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Genevieve, Noor and Callum did not answer; Lucie is untried and fits a 10:30 gloss with Mira."
+  }
+ },
+ "1922a5389bbc334e6c23f184": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum is held 12:00 with Mira and still needs his offer drafted."
+  }
+ },
+ "3d6df75a0d931c45c00f248e": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for root colour."
+  }
+ },
+ "a4a6433a885b4f4e3e2ea336": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked at 10:30 with Mira. Callum's 12:00 offer was already sent and is held until 9:34. Waiting for his reply. Nothing else for Odette to decide.",
+   "why": "Noor booked; the gap is fully held, so only Callum's answer is pending."
+  }
+ },
+ "80f09604bf7738b56cecc2c0": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira's 12:00 cut and blow-dry."
+  }
+ },
+ "e765c503ff1bab75ddec6533": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 12:00 with Mira. Noor's 10:30 offer for root colour is sent and her hold runs to 9:34. We are waiting for her reply.",
+   "why": "Callum is booked. Noor still holds 10:30-12:00 and has not answered yet."
+  }
+ },
+ "7f64ed39b6edb42860937b8f": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 12:00 with Mira. Noor is held at 10:30 for root colour and her offer is sent. Waiting for Noor's reply.",
+   "why": "Callum booked 12:00-13:00; only Noor's 10:30-12:00 hold remains, awaiting her answer."
+  }
+ },
+ "45f8ee3255b36bfae93e2f12": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum declined; Hana's 60-minute cut fills 12:00-13:00 with Mira and she gets plenty of warning."
+  }
+ },
+ "21d91a370417b8315b5eadfa": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, Jun has a spot at 15:00 for a root colour, listed at $115. Would you like it?",
+   "why": "Noor asked for 3 pm; Jun is free then, so her moved hold needs a message."
+  }
+ },
+ "536fa20e38495e6a7b95b079": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00. Callum is held 12:00-13:00 and his offer was sent, so we are waiting for his reply.",
+   "why": "Noor booked; Callum's hold fills the rest of the gap and he has not answered yet."
+  }
+ },
+ "8ab146cefa781018420c577c": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, Jun has a spot at 15:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum asked for 3 pm; Jun is free then and his hold is moved."
+  }
+ },
+ "207e9c9b8b88dc82905de986": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "11:00",
+   "why": "Noor declined; Hana's 60-minute cut fits 11:00-12:00, and she is 75 minutes away so 10:30 is too soon."
+  }
+ },
+ "22ad516028256e7b08b9a28e": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for root colour."
+  }
+ },
+ "e9b5bc88b68124ad5069198f": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for a cut and blow-dry."
+  }
+ },
+ "3393a5ceb25321aa3533e1f8": {
+  "tool": "let_go",
+  "args": {
+   "client": "noor",
+   "why": "Noor declined the 10:30 root colour, so Mira's 10:30-12:00 is free again."
+  }
+ },
+ "220b1dac26fc63849c099174": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "jun",
+   "start": "15:00",
+   "why": "Noor asked for 3 instead; Jun does colour and is free 15:00-18:00, fitting her 90 minutes."
+  }
+ },
+ "8663916ba884e72e33a48d36": {
+  "tool": "let_go",
+  "args": {
+   "client": "callum",
+   "why": "Callum said no thanks, so Mira's 12:00-13:00 is free again for someone else."
+  }
+ },
+ "b416455c43a2ba9d46c6b253": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "jun",
+   "start": "15:00",
+   "why": "Callum asked for 3 pm; Jun does cuts and is free 15:00-18:00, which frees Mira's 12:00 hour."
+  }
+ },
+ "84d90afc2c4201d50d173d4b": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to 12:00 with Mira, which fills the last of the gap."
+  }
+ },
+ "ef554f59100808f747336675": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve three drafts. Geneviève is offered Jun at 15 h, which is the time she asked for. Noor is offered Mira at 10:30 and Callum Mira at 12:00, which together fill the gap. Then we wait for replies.",
+   "why": "Gap 10:30-13:00 is covered by Noor and Callum; Geneviève's moved hold is drafted; all three drafts need approval."
+  }
+ },
+ "ff41ec09868b1ee9ec241f73": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked 10:30-12:00 with Mira. Callum's offer for 12:00-13:00 is sent and held until 9:18. Waiting for his reply.",
+   "why": "Noor is booked; the rest of the gap is held for Callum, who has not answered yet."
+  }
+ },
+ "ba89aa4085d32b710c3a1455": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Noor fits 10:30-12:00 before her 12:15 pickup; her first hold lapsed unanswered."
+  }
+ },
+ "221ac982a30a0b5542e264f5": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to 10:30 with Mira, which completes the gap alongside Callum."
+  }
+ },
+ "11c52e8440eac302ddb53c78": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum fits 60 min over lunch after Lucie, filling most of the remaining gap."
+  }
+ },
+ "cc46b2310fbec259f721028f": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked 12:00-13:00 with Mira. Noor's offer for 10:30-12:00 has been sent, so we're waiting for her reply. Nothing else in the gap is free.",
+   "why": "Callum booked; Noor holds the rest of Mira's gap and has not yet answered."
+  }
+ },
+ "54c19602a8ac8d7499e505f8": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to 10:30 root colour with Mira, which finishes 12:00 before her 12:15 pickup."
+  }
+ },
+ "7f9a1910d082a82e1844a88b": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held 12:00 with Mira after Callum declined; she needs an offer."
+  }
+ },
+ "c32a8c5a7e3a84d8accc093e": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00. Callum is held 12:00-13:00 and his offer was already sent. Waiting for Callum's reply.",
+   "why": "Noor booked; Callum's hold covers the rest of the gap, so only his answer is pending."
+  }
+ },
+ "b6446179db2825e8ba77db51": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to his held 12:00 slot with Mira."
+  }
+ },
+ "665013274a0afa0d58bf344b": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 11:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held at 11:00 with Mira and needs an offer drafted before Odette approves."
+  }
+ },
+ "784292d639324d863c382faf": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum moved to 15:00, so Hana's 60-minute cut fills Mira's 12:00-13:00 and gets hours of warning."
+  }
+ },
+ "d177bef774d86a04cd6d0a2c": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00. Noor's root colour offer at 10:30 is still held and sent. Waiting for Noor's reply.",
+   "why": "Callum is booked; Noor still holds the 10:30-12:00 piece and has not answered."
+  }
+ },
+ "ba9ea7b90bf2c58fdbc8dbc0": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "lucie",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Noor moved to 15:00 with Jun; Lucie's 45-minute gloss fits Mira's open 10:30 and she has waited longest of those who fit."
+  }
+ },
+ "9f5bee7a1a9f2ab4e7c75215": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, Jun has a spot at 15:00 for a root colour, listed at $115. Would you like it?",
+   "why": "Noor asked for 3 instead; Jun's 15:00 hold fits, so she needs a message about the new time."
+  }
+ },
+ "4c62b5879161443fb33860e1": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor is booked 10:30-12:00 with Mira for root colour, and Callum is booked 12:00-13:00 with Mira for cut and blow-dry. Nothing else to do.",
+   "why": "Noor and Callum both said yes, so Mira's 10:30-13:00 gap is filled."
+  }
+ },
+ "315a8b585391a63e762c5f05": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h; Noor and Callum still hold the Mira gap."
+  }
+ },
+ "55e5c2152c167e1280a58d49": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum declined; Hana's 60-minute cut fills Mira's 12:00-13:00 and she is free then."
+  }
+ },
+ "5dc9cb0c1f8357f8f67c3175": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, 12:00 with Mira is no longer on offer, but Jun has a spot at 15:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum asked for 3; his hold moved to Jun 15:00, so he needs a message about the new time."
+  }
+ },
+ "a70033bac628575e761dd776": {
+  "tool": "let_go",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève declined the 15 h offer with Jun, so her hold is freed. Noor and Callum still fill Mira's gap."
+  }
+ },
+ "8b2a1601c8ebfb0d1e76aeda": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "11:00",
+   "why": "Hana's 60-minute cut fills most of the 90-minute gap, and 11:00 gives her warning for the drive from Arnprior."
+  }
+ },
+ "1570a3c63043073b0591941d": {
+  "tool": "let_go",
+  "args": {
+   "client": "noor",
+   "why": "Noor declined the 10:30 Mira offer, so that 90 minutes is free again."
+  }
+ },
+ "eb35914ca617b92e29ddc91e": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for her root colour."
+  }
+ },
+ "af317617078c7ac1e4bbd347": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève repeated her 15 h request, likely before she saw our 9:06 offer for Jun at 15 h, so nothing new is needed. Mira 10:30 (Noor) and 12:00 (Callum) are held and sent. Waiting for replies from all three.",
+   "why": "Geneviève's repeat crossed with the sent Jun 15 h offer; Noor and Callum already fill the Mira gap."
+  }
+ },
+ "b19c828a6396f72deb74f2d7": {
+  "tool": "let_go",
+  "args": {
+   "client": "callum",
+   "why": "Callum said no thanks, so Mira's 12:00-13:00 time is free again for someone else."
+  }
+ },
+ "1218a46bcebcff572a36e61b": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for his cut and blow-dry."
+  }
+ },
+ "443ab38069aa3b360d5f9ff5": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "noor",
+   "text": "Hi Noor, I'm sorry, 3:00 isn't possible for a root colour. Mira still has 10:30 for you, if you'd like it.",
+   "why": "Noor is only free until 12:15 and 3:00 is held for Geneviève, so I'm offering her held 10:30 once."
+  }
+ },
+ "f54f6a3b6d0091f87ada6d52": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to 12:00 with Mira, which fills the rest of the gap."
+  }
+ },
+ "3cc9264141caf102f1352d23": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, sorry, 3:00 isn't open for a cut and blow-dry. I'm still holding Mira at 12:00 for you, listed at $78. Would that work?",
+   "why": "Jun at 15:00 is held for Geneviève, so Callum's time is impossible; offering his held Mira 12:00 once."
+  }
+ },
+ "97903522ae9d0a2585597076": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "noor",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "All holds expired and the full gap is free again. Noor fits 10:30-12:00 and leaves by 12:15."
+  }
+ },
+ "a3aad529399c511231dd0e34": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor is booked 10:30-12:00 with Mira for root colour, and Callum is booked 12:00-13:00 with Mira for cut and blow-dry.",
+   "why": "Noor and Callum are both booked, so nothing is left free in Mira's gap."
+  }
+ },
+ "d1390c9b4ba8a45c7f16a05e": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "lucie",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Noor and Callum used their one offer; Lucie's gloss fits Mira's colour time and her free window."
+  }
+ },
+ "d3cec80cec480a8042778e2d": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira 10:30-12:00 root colour."
+  }
+ },
+ "3f9222d67d886299b820581f": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor is booked 10:30-12:00 for root colour and Callum 12:00-13:00 for cut and blow-dry. Geneviève asked for no more messages and was not contacted again.",
+   "why": "Noor and Callum both said yes, so nothing is left free in Mira's gap."
+  }
+ },
+ "68bfc52adcf5a868cbdfa80d": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "11:15",
+   "why": "Lucie holds 10:30-11:15; Hana's 60-minute cut fits right after, and she is free all day."
+  }
+ },
+ "7ce2974dbd7e119e454e29ec": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira 12:00-13:00, which fills the last of the gap."
+  }
+ },
+ "e18e9abb3734537bcfc7a521": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor Haddad is booked 10:30-12:00 for a root colour, and Callum Reid 12:00-13:00 for a cut and blow-dry. Geneviève asked for no more messages, so she was not contacted again.",
+   "why": "Noor and Callum are both booked, so nothing is left to fill in Mira's 10:30-13:00 gap."
+  }
+ },
+ "df3799ce56d254361ab8a581": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve the draft to Hana for 12:00 cut and blow-dry with Mira. Noor's 10:30 offer is already out, so with Hana the gap is fully held. Then we wait for replies.",
+   "why": "Callum said no; Hana now holds 12:00 with Mira and her draft needs Odette's approval."
+  }
+ },
+ "8b5f1f1aab34b35dac1f461f": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said yes to root colour at 10:30 with Mira, which completes the gap."
+  }
+ },
+ "1bd73919c1b25253cbc1a535": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana holds Mira 12:00-13:00 after Callum asked for 15:00, and every hold needs a draft."
+  }
+ },
+ "8c399e9fa977f355f9bd9ec9": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h. Noor (Mira 10:30) and Callum (Mira 12:00) are held and their offers are sent. Waiting for their replies.",
+   "why": "Geneviève's move left the gap to Noor and Callum, who both still need to answer."
+  }
+ },
+ "fdc28c7b813ab805a9f1a467": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "lucie",
+   "text": "Bonjour Lucie, Mira a une place à 10 h 30 pour un gloss, au prix de 62 $. Est-ce que ça vous intéresse?",
+   "why": "Lucie is held 10:30 with Mira and needs an offer; Noor moved to Jun, freeing the morning."
+  }
+ },
+ "4cbfc028878028bdb0f19749": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve Hana's draft: 11:00 cut and blow-dry with Mira. Callum's offer at 12:00 is still out. 10:30-11:00 stays open because nobody waiting fits 30 minutes.",
+   "why": "Hana's draft needs approval; no waiting client fits the remaining 30 minutes."
+  }
+ },
+ "d7e90c6cb289492bc442db61": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held with Mira at 12:00 after Callum declined; she needs an offer drafted."
+  }
+ },
+ "ea70105c417d27f5ac17d3af": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "callum",
+   "text": "Hi Callum, Jun has a spot at 15:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Callum asked for 3; earlier draft was refused for naming 12:00, so this names only 15:00."
+  }
+ },
+ "d09b3b1a9c174f7e63b3c5b6": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève declined, but the gap is still fully held: Noor at Mira 10:30 and Callum at Mira 12:00. Waiting for Noor and Callum to reply.",
+   "why": "Noor and Callum together still fill Mira's 10:30-13:00 gap; their replies are pending."
+  }
+ },
+ "c918d8e801d7b5f1af4fb179": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Noor moved to Jun at 15:00, so Hana's 60-minute cut fits Mira's open 10:30 slot."
+  }
+ },
+ "005ade7710160edf38503f1c": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00. Callum is held 12:00-13:00 and Geneviève is held with Jun at 15 h. Waiting for both to reply.",
+   "why": "Noor booked; the rest of the gap is held for Callum, so we wait for his and Geneviève's replies."
+  }
+ },
+ "50c2af96ee3a30fc8cd20713": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 11:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held at 11:00 with Mira and has no offer drafted yet."
+  }
+ },
+ "51a294157b17dd58a3b9f7aa": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30; her root colour ends 12:00, before her 12:15 limit."
+  }
+ },
+ "4c0ffe24a68711fa2afcb44f": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, so book his held slot."
+  }
+ },
+ "d37535d99cf9071cdbcff7fc": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "11:00",
+   "why": "Noor declined; Hana's 60-minute cut fits before Callum, and 11:00 gives her warning from Arnprior."
+  }
+ },
+ "5babfd081b3e9a7ac849a77c": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum declined; Hana's 60-minute cut fits Mira 12:00-13:00 exactly and she gets nearly three hours' warning."
+  }
+ },
+ "2bf9030379f9b805a7c94b33": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00. Still waiting for Noor's answer on Mira 10:30 and Geneviève's answer on Jun at 15 h. Nothing for Odette to decide now.",
+   "why": "Callum booked; Noor and Geneviève offers are sent and unanswered, so the gap is held in full."
+  }
+ },
+ "9934987f408014c371ff24ee": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor Haddad is booked 10:30-12:00 for root colour, and Callum Reid 12:00-13:00 for cut and blow-dry. Nothing more to offer.",
+   "why": "Noor and Callum both said yes and are booked, so the whole gap is filled."
+  }
+ },
+ "b1966455e51fca2861633a18": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve Noor's reply. She asked for 3:00, but she is only free until 12:15, so the draft offers her Mira at 10:30 again. Geneviève and Callum are still holding offers.",
+   "why": "Noor's draft is unsent; Odette must approve it before it goes out."
+  }
+ },
+ "4eed4ff63b91bcbd4e9db79f": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor Haddad is booked 10:30-12:00 for root colour and Callum Reid 12:00-13:00 for cut and blow-dry. Nobody else needs an offer.",
+   "why": "Noor and Callum both said yes, so nothing in Mira's 10:30-13:00 gap is free."
+  }
+ },
+ "1f90f05044f22095c8ce541f": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve the draft to Callum. 3:00 isn't open because Geneviève's hold has Jun then, so it offers him Mira at 12:00 again. Noor and Geneviève are still waiting on replies.",
+   "why": "Callum's 3:00 clashes with Geneviève's hold on Jun; his reply needs Odette's approval."
+  }
+ },
+ "3b8f42e5e61583bbdfabf802": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "lucie",
+   "text": "Bonjour Lucie, Mira a une place à 10 h 30 pour un gloss, au prix de 62 $. Est-ce que ça vous intéresse?",
+   "why": "Lucie is held 10:30 with Mira and needs her offer before the remaining 11:15-13:00 is filled."
+  }
+ },
+ "bbca9cb13facd83f7321d4da": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor Haddad is booked 10:30-12:00 for root colour, and Callum Reid 12:00-13:00 for cut and blow-dry. Nothing is left to fill.",
+   "why": "Noor and Callum both said yes and are booked, so Mira's 10:30-13:00 gap is filled."
+  }
+ },
+ "21ef93e459ac073e88cc0653": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "f5e2b76e55456d66668a8b80": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "lucie",
+   "text": "Bonjour Lucie, Mira a une place à 10 h 30 pour un gloss, au prix de 62 $. Est-ce que ça vous intéresse?",
+   "why": "Lucie is held 10:30 with Mira and needs her offer drafted; Hana's draft follows."
+  }
+ },
+ "f31a0c84d4ee35386a2f0764": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to the 10:30 root colour with Mira."
+  }
+ },
+ "95460e1ddc167c85c83ae8ce": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "lucie",
+   "chair": "mira",
+   "start": "10:30",
+   "why": "Noor, Callum and Geneviève had their one offer; Lucie's 45-minute gloss fits Mira's open gap."
+  }
+ },
+ "80e0a438c0e3798e0258f0ef": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's 10:30-13:00 gap is full: Noor Haddad is booked 10:30-12:00 for root colour, and Callum Reid 12:00-13:00 for cut and blow-dry. No other offers are pending.",
+   "why": "Noor and Callum are both booked, so nothing is left in Mira's gap."
+  }
+ },
+ "e10e8d863141e4db213a9cf7": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, so I'm booking him."
+  }
+ },
+ "046b4fa673eb6e7cb8791789": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts: Callum at 15:00 with Jun (he asked for 3), and Hana at 12:00 with Mira for cut and blow-dry. Noor's 10:30 offer is still out. Then we wait for replies.",
+   "why": "Callum's hold moved to Jun at 15:00; Hana now holds Mira 12:00, so the gap is full again."
+  }
+ },
+ "51fcc9755c524de4dd973141": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "ce8809f211498e112247efe2": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for her root colour."
+  }
+ },
+ "a476290cf0a95eab4f10781b": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to the 11:00 cut and blow-dry with Mira."
+  }
+ },
+ "9b1b3b158fc50c04c9348733": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, so his hold becomes a booking."
+  }
+ },
+ "8df743fa349762773268ca14": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts: Noor moved to 15:00 with Jun for root colour, and Lucie at 10:30 with Mira for gloss. Mira 11:15-12:00 stays open because nobody on the list fits 45 minutes. Callum's 12:00 offer is still out. Then we wait for replies.",
+   "why": "Noor's move and Lucie's offer need Odette's approval before sending; no waiting client fits the 45-minute remainder."
+  }
+ },
+ "3a83eaf8f365caeecadfc779": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for root colour."
+  }
+ },
+ "97cabd7e0f0829a4e306d9a1": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is fully held: Noor at 10:30 (offer sent) and Hana at 12:00 for cut and blow-dry (draft ready). Odette, please approve Hana's draft. Then we wait for replies from Noor and Hana.",
+   "why": "Nothing is left free; Hana's draft needs Odette's approval before sending."
+  }
+ },
+ "30e66bb0f48aa8942449c43e": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to the Jun 15 h offer, so I'm booking her."
+  }
+ },
+ "3ef35e9620afdc55cae9f509": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "12:00",
+   "why": "Callum moved to 15:00 with Jun, so Hana's 60-minute cut fills Mira's free 12:00 hour."
+  }
+ },
+ "462f08ddcffe21f165f19186": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira 12:00-13:00, which completes the gap after Noor's booking."
+  }
+ },
+ "91ecb6ae0024ae6209477201": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00. Callum's 12:00 offer with Mira is still out, and Geneviève's 15 h offer with Jun is sent. Waiting for both replies.",
+   "why": "Noor is booked; Callum's 12:00 hold and Geneviève's reply are still pending."
+  }
+ },
+ "0573f5c74a927b8e03ca4120": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00. Noor's offer for Mira 10:30 is still out, and so is Geneviève's offer for Jun at 15 h. Waiting for both replies.",
+   "why": "Callum is booked. Noor and Geneviève have not yet answered their offers."
+  }
+ },
+ "d5473b4ead336e2db5830df8": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira is held 11:00 for Hana and 12:00 for Callum. Odette, please approve Hana's drafted offer. The 30 minutes at 10:30 stay open, because nobody waiting fits that short. Then we wait for replies.",
+   "why": "Hana's draft awaits approval; no waiting client fits the 30-minute piece at 10:30."
+  }
+ },
+ "8067cbcd4856748d48b89e18": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held at Mira 12:00 after Callum declined; she needs an offer drafted."
+  }
+ },
+ "f6c9d6a9f5df419a31721f82": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "11:00",
+   "why": "Noor moved to 15:00; Hana can't make 10:30 but 11:00 gives her warning and fills 60 minutes."
+  }
+ },
+ "18e952738ffad968755a2d6c": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15:00, so her held time can be booked."
+  }
+ },
+ "8840dd2c7d0a72c66717a20e": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 11:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held with Mira at 11:00 and still needs an offer drafted."
+  }
+ },
+ "42e572cc55109d371ad574d0": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "66c9d50527a4e1cd7f460de2": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said a clear yes to Mira 10:30; with Callum at 12:00 this fills the gap."
+  }
+ },
+ "55be4da5e826bcaea1fbcd1c": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30; her hold and Callum's together fill the gap."
+  }
+ },
+ "22ee1d490a837425c4e31e3b": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "be987afb4dbc42470b1813b1": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, filling the back half of the gap."
+  }
+ },
+ "665f0ae6f1aa9540960bd688": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 12:00 with Mira. Noor's 10:30 root colour offer is still out, held until 9:34. Waiting for Noor's reply. Odette has nothing to decide yet.",
+   "why": "Gap is fully held: Hana booked 12:00-13:00, Noor's 10:30 offer awaits her answer."
+  }
+ },
+ "c9027f8e3556b24b74473f7b": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, the held cut and blow-dry."
+  }
+ },
+ "412a4eac897b09218014f2ae": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for her root colour."
+  }
+ },
+ "35c57fb2c57d24a2c9b840ad": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked at 10:30 with Mira. Hana's 12:00 offer is sent and held until 9:37, so we are waiting for her reply. Nothing for Odette to decide.",
+   "why": "Noor booked; the gap is fully held, and Hana has not answered yet."
+  }
+ },
+ "007f35509a2cd3f7cd0d965a": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "11:15",
+   "why": "Hana's 60-minute cut fits after Lucie at 11:15; she is free all day and has time to travel."
+  }
+ },
+ "5ed58b771b285044f9844174": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 11:15 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held 11:15 with Mira and still needs her offer drafted."
+  }
+ },
+ "ba35325d3cdb13bd4af2c182": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to the 10:30 root colour with Mira."
+  }
+ },
+ "fe92392237b3541686f1ccef": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00 and Geneviève with Jun at 15 h. Noor's hold with Mira at 10:30 is still open, so we wait for her reply.",
+   "why": "Gap is fully held; only Noor's reply on Mira 10:30 is still pending."
+  }
+ },
+ "49bdc101a396c8800fb6b197": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to the 12:00 cut and blow-dry with Mira, which fills the back half of the gap."
+  }
+ },
+ "196de57b44378bb61392e6ce": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 15:00 cut and blow-dry with Jun."
+  }
+ },
+ "55bd027871848b452c09cb66": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "lucie",
+   "text": "Bonjour Lucie, Mira a une place à 10 h 30 pour un gloss, au prix de 62 $. Est-ce que ça vous intéresse?",
+   "why": "Lucie is held with Mira 10:30-11:15 and needs her offer drafted before Odette approves."
+  }
+ },
+ "9f36a55c03795982f4ddb236": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00 and Geneviève with Jun at 15 h. Callum is still held with Mira 12:00-13:00 and his offer is sent. Waiting for his reply.",
+   "why": "Gap is fully covered; only Callum's answer is outstanding."
+  }
+ },
+ "0c6643b8d7f0e010e203f57c": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 12:00 with Mira. Hana's offer for 11:00 is still out, so we wait for her reply. 10:30-11:00 stays open because nobody waiting fits 30 minutes.",
+   "why": "Callum is booked. Hana's 11:00 offer is pending, and nobody on the list fits the 30-minute piece."
+  }
+ },
+ "4ffd76389cd13e96a1a78ccb": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked at Mira 10:30-12:00. Callum's hold at Mira 12:00-13:00 is still open, so we are waiting for his reply.",
+   "why": "Noor is booked; Callum's offer for 12:00 is the last piece and awaits his answer."
+  }
+ },
+ "97de37e796aaebd98757add7": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 11:00 with Mira. Callum's 12:00 offer is still out, so we wait for his reply. Nobody on the list fits 10:30-11:00 (30 min), since the shortest service is 45 minutes.",
+   "why": "Callum has not answered; nobody waiting fits the 30-minute opening."
+  }
+ },
+ "f9776b5eb512e9e965196b9b": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at Mira 12:00. Noor is still held at Mira 10:30 and has not replied yet. Waiting for her answer.",
+   "why": "Callum booked; Noor's offer for Mira 10:30 is still open, so the gap is not yet full."
+  }
+ },
+ "c1161f9d1785cd2f3c4a39ed": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said a clear yes to Mira 10:30-12:00, which ends before her 12:15 pickup."
+  }
+ },
+ "f29a19cc5f89b4a2ee7f7701": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts: Noor moved to 15:00 with Jun, and Lucie at 10:30 with Mira. Mira 11:15-12:00 stays open, nobody fits 45 min. Callum's 12:00 offer is still out.",
+   "why": "Noor and Lucie drafts need Odette's approval; 45 minutes remain open because nobody fits."
+  }
+ },
+ "65ca0cc23d8339133340d3ee": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 12:00 for a cut and blow-dry."
+  }
+ },
+ "e39e74cef8478b73f7cf0f9e": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00 and Geneviève with Jun at 15 h. Callum is still held with Mira 12:00-13:00, so I am waiting for his reply.",
+   "why": "Gap is covered; only Callum's answer is outstanding."
+  }
+ },
+ "4bc311808c198828dd7da350": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira 10:30-12:00; the gap shows nothing free because her hold covers it."
+  }
+ },
+ "060b95f3b04499fc6f616048": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 12:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held at Mira 12:00 and needs her offer drafted before waiting."
+  }
+ },
+ "836754811310760ad1a378b0": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum said yes to Mira at 12:00, which fills the rest of the gap after Noor."
+  }
+ },
+ "6fea2b58a99c1e80394d0750": {
+  "tool": "wait",
+  "args": {
+   "message": "The Mira gap is full: Noor 10:30-12:00 and Callum 12:00-13:00 are both booked. Geneviève still holds Jun at 15 h, so we are waiting for her reply before closing.",
+   "why": "Gap is filled, but Geneviève's 15 h offer with Jun is still unanswered."
+  }
+ },
+ "30630889a067eed7e0904f35": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for cut and blow-dry."
+  }
+ },
+ "9f7ea35180f1a75bdffb5d90": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:00 for a cut and blow-dry."
+  }
+ },
+ "66947bdd202b9e1dfdcce282": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve Hana's draft: Mira at 12:00 for a cut and blow-dry, $78. Callum said no. With Noor at 10:30 this fills the gap. Then we wait for replies from Hana, Noor and Geneviève.",
+   "why": "Hana's offer for Mira 12:00 is drafted but unsent. Odette must approve it."
+  }
+ },
+ "4fef12c32499070337b92a0c": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00 and Geneviève is booked with Jun at 15 h. Noor's hold on Mira 10:30-12:00 is still waiting for her reply. Nothing for Odette to decide.",
+   "why": "Gap is covered by Callum's booking and Noor's pending hold; only Noor's answer is outstanding."
+  }
+ },
+ "d91f185f711d4cb5aafa7449": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h. Mira's 10:30-13:00 gap is held for Noor at 10:30 and Callum at 12:00, and both offers are sent. Still waiting on their replies.",
+   "why": "Wait is unavailable. Noor and Callum hold the whole Mira gap and Geneviève is booked."
+  }
+ },
+ "7a60dc8454ce81dc6cd54678": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve Hana's draft (Mira 11:00, cut and blow-dry). Callum is still pending for 12:00. Nobody waiting fits the 10:30-11:00 piece, since Lucie needs 45 minutes. Then we wait for replies.",
+   "why": "Hana's draft is unsent; no one on the list fits the 30-minute piece at 10:30."
+  }
+ },
+ "42ce40ca8b4f0dff3cffd8c1": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 11:00 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held 11:00 with Mira but has no draft yet; nobody fits the remaining 30 minutes."
+  }
+ },
+ "417c3fe91b2f4a8e0e72b14c": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00. Callum's offer for Mira at 12:00 is still out, and Geneviève's offer for Jun at 15 h is out. Waiting for their replies.",
+   "why": "Noor is booked and Callum holds the rest of the gap, so only replies from Callum and Geneviève remain."
+  }
+ },
+ "b25657792b19a396bc549a22": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to 10:30 root colour with Mira, which fills the rest of the gap."
+  }
+ },
+ "5cc2cb25e1e6eb5610458746": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor 10:30-12:00 and Callum 12:00-13:00 are booked. Only Geneviève's offer for Jun at 15 h is still open. Nothing for Odette to decide.",
+   "why": "Gap is filled; Geneviève's separate 15 h offer still needs her reply before closing."
+  }
+ },
+ "12a80b70153dcfbf99b80e4c": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h. Mira's gap is held by Noor at 10:30 and Callum at 12:00. Waiting for their replies. Odette has nothing to decide now.",
+   "why": "Noor and Callum hold the whole gap and have not answered yet."
+  }
+ },
+ "1575a4febb128719b8483b54": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00. Noor still holds Mira 10:30 and has not answered. Geneviève holds Jun at 15 h and has not answered. Waiting for their replies.",
+   "why": "Callum's yes fills 12:00-13:00; Noor and Geneviève offers are still pending."
+  }
+ },
+ "35cdfb03974a9bb7791ceb1e": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00. Mira 10:30-12:00 is still held for Noor, who hasn't replied. Geneviève's Jun 15 h offer is also waiting on her answer. Nothing for Odette to decide yet.",
+   "why": "Callum booked; waiting on Noor's reply for 10:30 and Geneviève's reply for 15 h."
+  }
+ },
+ "e5676f20a11bda5783ef4c87": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to the 12:00 cut and blow-dry with Mira, which fills the rest of the gap."
+  }
+ },
+ "2ed6b1b6af376934cc1e010d": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira at 10:30. Callum's hold at 12:00 with Mira is still out, and Geneviève's hold with Jun at 15 h is out too. Waiting for both to reply.",
+   "why": "Noor is booked. Callum and Geneviève still hold times and haven't answered the latest offers."
+  }
+ },
+ "9d43996338280a2234a66560": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 11:15 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held 11:15 with Mira and needs a draft; she lives far and needs warning."
+  }
+ },
+ "2661c4eb62c12cc85ef60750": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked 10:30-12:00 with Mira. Hana's 12:00 offer for Mira and Callum's 15:00 offer with Jun are still out. Waiting for their replies.",
+   "why": "Noor is booked; the 12:00-13:00 slot is held for Hana, and Callum's 15:00 offer is pending."
+  }
+ },
+ "aa3f4f439ea9db96d1e067ff": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said a clear yes to Mira 10:30; this fills the rest of the gap with Callum."
+  }
+ },
+ "55d735009c7fe22ced1bb62a": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts: Lucie at 10:30 for a gloss with Mira, and Hana at 11:15 for a cut and blow-dry with Mira. The last 45 minutes, 12:15-13:00, have nobody who fits. Then we wait for their replies.",
+   "why": "Lucie and Hana are held and drafted; nobody left fits 12:15-13:00 on Mira."
+  }
+ },
+ "62d2273399b5ceaba3cacfab": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 12:00 with Mira. Noor's 10:30 offer with Mira and Callum's 15:00 offer with Jun are still out. Waiting for their replies.",
+   "why": "Hana filled 12:00-13:00; Noor's 10:30 offer and Callum's 15:00 offer await answers."
+  }
+ },
+ "1aa612c5b5c196d530736a6d": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira 12:00-13:00, which fills the last of the gap."
+  }
+ },
+ "c6296515198a6b3105005290": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 15:00 with Jun. Noor (10:30) and Hana (12:00) offers on Mira are still out, so Mira's gap is fully held. Waiting for their replies.",
+   "why": "Callum is booked elsewhere; Noor and Hana still hold the whole gap and haven't answered."
+  }
+ },
+ "9cfad01a2b3f19f8b9ababc7": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "hana",
+   "chair": "mira",
+   "start": "11:15",
+   "why": "Lucie holds 10:30-11:15; Hana's 60-minute cut fits 11:15 with Mira and she has nearly two hours' warning."
+  }
+ },
+ "40caaeddf61f6871519b0394": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira 12:00; this fills the rest of the gap."
+  }
+ },
+ "17206b8285c8b5ae39087e0f": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to the 11:00 cut and blow-dry with Mira."
+  }
+ },
+ "2270cf2beb34eb00a2a14de0": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "abfe54ab0587741380829338": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30, which completes the gap alongside Callum."
+  }
+ },
+ "086af764301bb08de9f59f59": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked at 10:30 with Mira. Hana is held at 12:00 and her offer is sent. Waiting for Hana's reply.",
+   "why": "Noor is booked; Hana's hold on 12:00-13:00 is the last piece of the gap."
+  }
+ },
+ "abb0b09dcd8f3e86ec5c5282": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "8d8216fe20e4eda916ed2828": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 12:00 with Mira. Noor's offer for 10:30 root colour is sent, so the gap is fully covered. Waiting for Noor's reply.",
+   "why": "Only Noor's 10:30-12:00 hold remains undecided; nothing else is free to offer."
+  }
+ },
+ "b10f8caf3bfe7ac116d7a9ab": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10:30 gloss with Mira."
+  }
+ },
+ "dc7f7fbadfa4b4212e40fc74": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to 15:00 with Jun for root colour."
+  }
+ },
+ "e993ea8f3a933725991a08dd": {
+  "tool": "wait",
+  "args": {
+   "message": "The gap is full: Noor is booked with Mira 10:30-12:00 and Callum 12:00-13:00. Geneviève's offer for Jun at 15 h is still out, so I'm waiting for her answer before closing.",
+   "why": "Mira's gap is filled by Noor and Callum; Geneviève still holds Jun 15:00 awaiting her reply."
+  }
+ },
+ "64b03838bf441d3bb0cb1bfa": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum said a clear yes to Mira at 12:00, filling the rest of the gap."
+  }
+ },
+ "e1f77f929e1e0e4203b5de22": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to the Jun 15:00 hold; the Mira gap is already full."
+  }
+ },
+ "05ba1f1e9f1b6a048d8030e3": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts. Callum is offered Jun at 15:00 for a cut and blow-dry, since he asked for 3. Hana is offered Mira at 12:00 for a cut and blow-dry. Noor's 10:30 offer is already out. Then we wait for replies.",
+   "why": "Mira's gap is fully held again: Noor, Hana, plus Callum's new time awaiting approval."
+  }
+ },
+ "288c931a9ef08b0f7bbddc81": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor is booked with Mira 10:30-12:00 and Callum with Mira 12:00-13:00. Geneviève's offer for Jun at 15:00 is still out, and she can be booked if she says yes.",
+   "why": "Noor and Callum together fill Mira's 10:30-13:00 gap, so nothing is left to offer."
+  }
+ },
+ "4fbd6c6c7175c6d35ce4f357": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, so her hold becomes a booking."
+  }
+ },
+ "7357110a8ad01b4df27e72c1": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 12:00 with Mira. Hana's offer for 11:00 is still out, so we wait for her reply. Nobody waiting fits the 30 minutes at 10:30 on their own. If Hana declines, I will try Lucie or others for 10:30-12:00.",
+   "why": "Remaining 30 minutes fits nobody; Hana's answer on the 11:00 hold decides what is next."
+  }
+ },
+ "b8fdab585842827d1ee9c77a": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 12:00 for cut and blow-dry."
+  }
+ },
+ "f0d19de7e0eb27f6c1f4960b": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira 10:30-12:00, which completes the gap with Callum."
+  }
+ },
+ "e05ebeb84953beff25a79dd8": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked 11:00-12:00 with Mira. Callum's 12:00 offer is still out, so we wait for his reply. Nobody waiting fits the 30 minutes at 10:30, since the shortest service is 45 minutes.",
+   "why": "Hana booked; Callum's offer pending; nobody fits the 30-minute piece at 10:30."
+  }
+ },
+ "b85ab419799c30ba50955125": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for her root colour."
+  }
+ },
+ "df18f99378bc070f9e869f55": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "25c382c1a828be5c9dcabd0d": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for his cut and blow-dry."
+  }
+ },
+ "072ebdb3aab19b8dcffc951e": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h. Mira's 10:30-13:00 gap is held for Noor at 10:30 and Callum at 12:00, and both offers are sent. Waiting for their replies.",
+   "why": "Geneviève is booked; Noor and Callum still hold the Mira gap and have not answered."
+  }
+ },
+ "fff75ccf7b49598f2d9d18b4": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "8627ba0edf0775daa7a3586f": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:00 for a cut and blow-dry."
+  }
+ },
+ "aeb1a40194b94da45989e66f": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's 10:30-13:00 gap is full. Noor is booked 10:30 for root colour, and Hana is booked 12:00 for cut and blow-dry. No offers are still out.",
+   "why": "Noor and Hana are both booked, so nothing is left to fill."
+  }
+ },
+ "24c8fa43b817cff42f92f0c6": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, which fills the rest of the gap after Noor."
+  }
+ },
+ "93016e4a5b5723810a1bf026": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "acb3cbefcdf833016664cc8c": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve the drafts for Noor (Jun 15:00) and Hana (Mira 11:00). Callum's offer for 12:00 is already out. Mira 10:30-11:00 is still open. Nobody waiting fits 30 minutes, since Lucie's gloss needs 45. We wait for replies.",
+   "why": "Noor and Hana drafts need approval. Nobody on the list fits the 30-minute piece at 10:30."
+  }
+ },
+ "6a0db7633d642ac09401ace6": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for her root colour."
+  }
+ },
+ "e16e75f563c4139977a0f03c": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for his cut and blow-dry."
+  }
+ },
+ "ef77459a508f9c2694309672": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30, which with Callum fills the gap."
+  }
+ },
+ "0ff084d26c8ef467c89be346": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "351afa40600f926a872f10dd": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor Haddad is booked 10:30-12:00 for root colour with Mira, and Hana Suzuki is booked 12:00-13:00 for cut and blow-dry with Mira. Nothing is left to fill.",
+   "why": "Noor and Hana are both booked with Mira, so 10:30-13:00 has no free time left."
+  }
+ },
+ "11c7d337255b354f14a9ac7a": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "3b8387831ac983dce4cb7f39": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said yes to Mira 10:30, which completes the gap alongside Callum."
+  }
+ },
+ "fa398ffd7d26e5c01253b783": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "4673e2d74c3c7ee885f52711": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, which fills the rest of the gap after Noor."
+  }
+ },
+ "00ae2a433412a12302750b2b": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 15:00 cut and blow-dry with Jun."
+  }
+ },
+ "b33a7ba266fc1a34da153b2c": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor is booked with Mira 10:30-12:00 and Callum with Mira 12:00-13:00. Geneviève moved to Jun at 15:00 and is booked too.",
+   "why": "Noor and Callum fill Mira 10:30-13:00; nothing is left to fill."
+  }
+ },
+ "25bb6251128e53a15da7192e": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts: Lucie at 10:30 for a gloss (62 $) and Hana at 11:15 for a cut and blow-dry ($78), both with Mira. Then we wait for replies. 12:15-13:00 stays empty because nobody left fits 45 minutes.",
+   "why": "Lucie and Hana are held and drafted. Nobody else fits the last 45 minutes: Amara needs curls, Mira can't, and Callum and Noor were already offered."
+  }
+ },
+ "6f523ec38c123944dcc2f91c": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to 12:00 with Mira, which fills the last of the gap."
+  }
+ },
+ "25462b8c33848dcaf8f1cd31": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10:30 gloss with Mira."
+  }
+ },
+ "85565b3b45f0c142ce7c01c1": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:15 for cut and blow-dry."
+  }
+ },
+ "9f1d3a4f1770f4f28c180bd9": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to root colour at 10:30 with Mira, which fills the gap with Hana."
+  }
+ },
+ "b5ad79b016c9aa7e46c690eb": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to root colour at 10:30 with Mira, which fits her 12:15 pickup."
+  }
+ },
+ "498822c12ecfad5ac63db29c": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum said yes to the 15:00 cut and blow-dry with Jun."
+  }
+ },
+ "9945fe9d510280ca64f388b9": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor is booked with Mira 10:30-12:00 and Callum with Mira 12:00-13:00. Geneviève is booked with Jun at 15:00. Nothing is left to fill.",
+   "why": "Noor and Callum fill Mira's 10:30-13:00 gap, and Geneviève is booked with Jun."
+  }
+ },
+ "f047564bfd90febcbf8b74b6": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to 12:00 with Mira for cut and blow-dry."
+  }
+ },
+ "c999803596bee2cde4fca58e": {
+  "tool": "draft_offer",
+  "args": {
+   "client": "hana",
+   "text": "Hi Hana, Mira has a spot at 11:15 for a cut and blow-dry, listed at $78. Would you like it?",
+   "why": "Hana is held with Mira at 11:15 but has no offer drafted yet."
+  }
+ },
+ "261ef7f59eb23d4d808f028e": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor Haddad is booked with Mira from 10:30 to 12:00 and Callum Reid from 12:00 to 13:00. Geneviève declined, and no other offers are open.",
+   "why": "Noor and Callum are booked back to back with Mira, so nothing in the gap is left to fill."
+  }
+ },
+ "9f143e52ddaa06da86b3aead": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Callum is booked 12:00 with Mira and Hana 11:00 with Mira. 10:30-11:00 stays empty because nobody waiting needs 30 minutes or less.",
+   "why": "Callum and Hana are booked; Lucie needs 45 minutes, so nobody fits the last 30."
+  }
+ },
+ "a8d0f6a934bdc23557081018": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana said a clear yes to the 12:00 cut and blow-dry with Mira, which fills the gap."
+  }
+ },
+ "93547db260f8cd0883e87ccf": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is filled from 11:00 to 13:00: Hana at 11:00 for a cut and blow-dry, Callum at 12:00 for a cut and blow-dry. 10:30-11:00 stays open because the shortest waiting service is 45 minutes.",
+   "why": "Hana and Callum are booked; nobody waiting fits the remaining 30 minutes, since Lucie needs 45."
+  }
+ },
+ "1c170b4d8a016c6e0ce20e73": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's 10:30-13:00 gap is full. Noor Haddad is booked 10:30-12:00 for a root colour, and Callum Reid is booked 12:00-13:00 for a cut and blow-dry. Geneviève declined.",
+   "why": "Noor and Callum are booked back to back, so nothing is left free in the gap."
+  }
+ },
+ "b1710dfea8ffe4f4745d35b4": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to 10:30 with Mira; root colour ends 12:00, before her 12:15 pickup."
+  }
+ },
+ "70234a714f939ac74186c10b": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 12:00 with Mira. Waiting for Lucie's reply on 10:30 and Noor's reply on 15:00 with Jun. Mira 11:15-12:00 stays open, since nobody else fits 45 minutes.",
+   "why": "Callum's booking leaves 45 minutes, which only Lucie fits, and her offer and Noor's are still out."
+  }
+ },
+ "54363c07b396584a7e35d9e5": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor is booked with Mira 10:30-12:00 and Callum with Mira 12:00-13:00. Geneviève is booked with Jun at 15:00 as she asked.",
+   "why": "Noor and Callum fill Mira's gap; Geneviève is booked with Jun at 15:00."
+  }
+ },
+ "1cb4d30d90fbe190e42e1290": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The Mira gap is full: Noor 10:30-12:00 and Callum 12:00-13:00 are booked. Geneviève is also booked with Jun at 15:00-17:30. Nobody else needs an offer.",
+   "why": "Gap is full; Noor, Callum and Geneviève all booked, so nothing is left to offer."
+  }
+ },
+ "33c3c25ce3717bd6093c2a6d": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for root colour."
+  }
+ },
+ "2b9ef19121eeb3d0985c7e8d": {
+  "tool": "hold_slot",
+  "args": {
+   "client": "callum",
+   "chair": "mira",
+   "start": "12:15",
+   "why": "Shift Callum to 12:15 so Hana's 60-minute cut can take 11:15 and fill the gap."
+  }
+ },
+ "0b1f1eb5577a5ed125161091": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Jun at 15:00 for a cut and blow-dry."
+  }
+ },
+ "f00e4932819efe6f3765d408": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 12:00, which fills the last hour of the gap."
+  }
+ },
+ "d4d38d1a9d25edc922fbc701": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h. Mira's gap is held for Noor at 10:30 and Hana at 12:00. Waiting for their replies.",
+   "why": "Geneviève booked elsewhere; Noor and Hana still hold the gap and have not answered."
+  }
+ },
+ "0780d470046754db60e4625a": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked at 15:00 with Jun. Offers to Lucie (10:30) and Callum (12:00) are out. Mira 11:15-12:00 stays open, since nobody waiting fits 45 min. Waiting for their replies.",
+   "why": "Noor is booked. Lucie and Callum are still deciding, and nobody else fits 11:15-12:00."
+  }
+ },
+ "2aa61952db220f1807ffe8d4": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to the 11:00 cut and blow-dry with Mira."
+  }
+ },
+ "5402a9aea85f1ddbd6fb0a0d": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor 10:30-12:00 and Callum 12:00-13:00 are both booked. Geneviève's offer for Jun at 15 h is sent and still held. Waiting for her reply, then I will book her or close the gap.",
+   "why": "Close was refused because Geneviève still holds Jun 15:00; she asked for that time, so I wait for her answer."
+  }
+ },
+ "e425caab8faff1a14e2fdcf2": {
+  "tool": "close_gap",
+  "args": {
+   "message": "The gap is full. Noor is booked with Mira 10:30-12:00 and Callum with Mira 12:00-13:00. Geneviève moved to Jun at 15 h and is booked there.",
+   "why": "Noor and Callum fill Mira's 10:30-13:00 gap, and Geneviève is booked with Jun."
+  }
+ },
+ "edc057122977fcc95a2f1dcf": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked with Mira 12:00-13:00. Noor's offer for Mira at 10:30 is still out, and so is Geneviève's offer for Jun at 15 h. Waiting for their replies. Odette has nothing to decide now.",
+   "why": "Hana filled 12:00-13:00; Noor's 10:30 hold and Geneviève's Jun offer still await answers."
+  }
+ },
+ "cc984e8ca2ca664b9463de0c": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "94b2523f8f3d18af0fd6bf41": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30, which she can make before 12:15."
+  }
+ },
+ "82b03f1a74e824df9b65e02e": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00. Hana's offer for Mira at 12:00 is sent, so nothing is free. Waiting for Hana's reply, and for Geneviève's reply about Jun at 15 h. Odette has nothing to decide now.",
+   "why": "Noor is booked and Hana holds 12:00-13:00, so only replies from Hana and Geneviève remain."
+  }
+ },
+ "99158cbc45a821a24a057f95": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15:00. Nobody on the list fits the 10:30-11:00 piece, since the shortest service is 45 minutes. Waiting for replies from Hana (Mira 11:00) and Callum (Mira 12:00).",
+   "why": "No one fits 30 minutes; Hana and Callum offers are still pending."
+  }
+ },
+ "005717f5691be8c694feb29c": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for his cut and blow-dry."
+  }
+ },
+ "594e002a5f6b579859f84886": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 12:00 with Mira. Hana's offer for Mira 11:00 is still out, so we wait for her reply. Nobody waiting fits the 10:30-11:00 piece, since the shortest service is Lucie's 45-minute gloss.",
+   "why": "Hana's reply is pending; no one on the list fits a 30-minute piece."
+  }
+ },
+ "b0f7448e7f92b94201decc2c": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor 10:30-12:00 and Callum 12:00-13:00 are booked. Geneviève is also booked with Jun at 15:00-17:30. Nothing left to fill.",
+   "why": "All offers are booked: Noor, Callum on Mira; Geneviève moved to Jun. No free time remains."
+  }
+ },
+ "e28d767a93367eaff35c8632": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for his cut and blow-dry."
+  }
+ },
+ "e60b675e5f558e0faf0c21e0": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked with Mira 11:00-12:00. The 10:30-11:00 piece is 30 minutes, and nobody waiting needs 30 minutes or less (Lucie needs 45). Still waiting on Callum for Mira 12:00 and Geneviève for Jun 15:00. Odette, nothing to approve now.",
+   "why": "Only 30 minutes remain and nobody fits; Callum and Geneviève have not replied yet."
+  }
+ },
+ "52033fa5bce9b369f5071042": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor 10:30-12:00 and Callum 12:00-13:00 are booked. Geneviève's offer for Jun at 15 h is still out, so we wait for her reply before closing.",
+   "why": "Gap is filled by Noor and Callum; Geneviève still holds a sent offer with Jun at 15:00."
+  }
+ },
+ "86ded5c6b383159e22299aab": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00 and Geneviève with Jun at 15 h. Callum's offer for Mira at 12:00 is still out, so we are waiting for his reply.",
+   "why": "Callum's hold on Mira 12:00-13:00 is the last piece of the gap and his reply is pending."
+  }
+ },
+ "01c069fa4066467022e8a168": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said yes to Jun 15:00 root colour."
+  }
+ },
+ "030ea5594750f16316e8b619": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:00 for a cut and blow-dry."
+  }
+ },
+ "f4c65386577bb4380a8cbf8a": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00 and Geneviève with Jun at 15 h. Mira 12:00-13:00 is still held for Callum, so we are waiting for his reply. Odette has nothing to decide.",
+   "why": "Noor booked; only Callum's reply for 12:00 is outstanding."
+  }
+ },
+ "52eee753fe4f774dbb380dd4": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira at 12:00 and Geneviève with Jun at 15 h. Noor's hold at Mira 10:30 is still out, so we are waiting for her reply. Odette has nothing to decide.",
+   "why": "Only Noor's 10:30 hold remains unanswered; the rest of the gap is booked."
+  }
+ },
+ "750ed6a390ab404decff214b": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00 and Geneviève is booked with Jun at 15 h. Noor still holds Mira 10:30-12:00 and hasn't answered. Waiting for Noor's reply.",
+   "why": "Only Noor's reply is pending for Mira 10:30; nothing else is free to offer."
+  }
+ },
+ "f665bbf32786ac04c24f4b28": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira at 10:30 and Geneviève with Jun at 15 h. Only Mira 12:00-13:00 is open, held for Callum. Waiting for his reply to the 12:00 offer.",
+   "why": "Callum's hold at 12:00 is the last open piece and his answer is pending."
+  }
+ },
+ "dd4740bb3ebc4573e94ae1ae": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor 10:30-12:00 and Callum 12:00-13:00 are booked. Geneviève still holds Jun at 15 h, which she asked for, and has not answered. Waiting for her reply, then I close.",
+   "why": "Gap is full, but Geneviève's approved offer for Jun at 15 h is still open."
+  }
+ },
+ "d58f911d813c2de4f0f77e2c": {
+  "tool": "wait",
+  "args": {
+   "message": "The gap is full: Noor is booked with Mira 10:30-12:00 and Callum with Mira 12:00-13:00. Geneviève's Jun 15 h offer is still out, so we wait for her answer. Nothing for Odette to decide.",
+   "why": "Gap is filled by Noor and Callum; Geneviève's separate 15 h offer still awaits her reply."
+  }
+ },
+ "9a7b5f0c94de2987cc4d2049": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00 and Geneviève with Jun at 15:00. Mira 10:30-12:00 is still held for Noor, whose offer was sent. Nothing for Odette to decide; waiting for Noor's reply.",
+   "why": "Noor's hold on Mira 10:30 is the last open piece and she has not answered."
+  }
+ },
+ "b6faf725697475c0ba95ea2a": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor at 10:30 and Callum at 12:00 are booked. Geneviève's offer for Jun at 15 h is still out, so I'm waiting for her reply before closing.",
+   "why": "Gap is filled, but Geneviève still has a live offer with Jun at 15:00 awaiting her answer."
+  }
+ },
+ "b951e517f09d9411dd142138": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10:30 gloss with Mira."
+  }
+ },
+ "c079c304424adf39fb7f10dc": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked 10:30-12:00 with Mira and Callum is booked 15:00 with Jun. Hana's 12:00 offer with Mira is still out, so we wait for her reply.",
+   "why": "Hana still holds Mira 12:00-13:00 and has not answered; the rest of the gap is booked."
+  }
+ },
+ "82e0af507145edd1f8226b62": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:15 for a cut and blow-dry."
+  }
+ },
+ "ebab0f2baab3e67521588d32": {
+  "tool": "wait",
+  "args": {
+   "message": "The gap is full: Noor 10:30-12:00 and Hana 12:00-13:00, both with Mira. Callum's 15:00 offer with Jun is still out. Waiting for his reply so I can book or release it.",
+   "why": "Gap is filled; Callum's separate 15:00 Jun offer still needs his answer."
+  }
+ },
+ "6ee59c8a7967c2d868310cca": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked at 10:30 with Mira. Hana's 12:00 offer with Mira is still out, so the gap is fully held. Waiting for Hana's reply.",
+   "why": "Noor and Callum are booked; Hana's 12:00 hold on Mira is the last open piece."
+  }
+ },
+ "23aeb22004fbabbea17aace0": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's 10:30-13:00 gap is full: Noor at 10:30 for root colour and Hana at 12:00 for cut and blow-dry. Callum's 15:00 offer with Jun is still out, and it is separate from this gap.",
+   "why": "Noor and Hana are booked back to back, so nothing is left to fill."
+  }
+ },
+ "0a2bfc3c5c2ca322759ef0a1": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 11:15 with Mira. Lucie's gloss offer at 10:30 is still out. Nobody else fits 12:15-13:00, so we wait for Lucie's reply.",
+   "why": "Hana booked; last 45 minutes have no fit, so Lucie's reply is the only pending item."
+  }
+ },
+ "332d50ea5fc2af434faf4e4e": {
+  "tool": "wait",
+  "args": {
+   "message": "Lucie is booked at 10:30 with Mira. Hana's offer for 11:15 is still out, so we wait for her reply. Nobody on the list fits the last 45 minutes (12:15-13:00). Callum has already had his one offer, and everyone else needs 60 minutes or more, needs curls, or is only free after work.",
+   "why": "Lucie booked; Hana's reply is pending and no one fits the remaining 45 minutes."
+  }
+ },
+ "c2f38d8b810a90a1ca711227": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 12:00 with Mira and Callum at 15:00 with Jun. Noor's 10:30 root colour offer with Mira is still out, so we wait for her reply.",
+   "why": "Noor holds Mira 10:30-12:00 and has not answered yet."
+  }
+ },
+ "5c506e1e73e6365fc3aeb6c7": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana (12:00 with Mira) and Callum (15:00 with Jun) are booked. Noor's 10:30 root colour offer with Mira is still out. Waiting for her reply.",
+   "why": "Noor holds the last piece, Mira 10:30-12:00; nothing else is free to offer."
+  }
+ },
+ "7687c65799dd3bd6f5c79b5c": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor Haddad is booked 10:30 for root colour and Hana Suzuki at 12:00 for cut and blow-dry. Nothing else is held or waiting.",
+   "why": "Noor and Hana are both booked, so Mira's 10:30-13:00 gap is completely filled."
+  }
+ },
+ "23d58f07973b8369d209d204": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's 10:30-13:00 gap is full: Noor Haddad is booked at 10:30 for root colour and Hana Suzuki at 12:00 for cut and blow-dry. Nobody else needs contacting.",
+   "why": "Noor and Hana both said yes and are booked, so nothing is left free."
+  }
+ },
+ "8b8a994ef91a2aca2c50ca2c": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to 15:00 with Jun for root colour."
+  }
+ },
+ "a00c35f09c69d34648719a47": {
+  "tool": "wait",
+  "args": {
+   "message": "Odette, please approve two drafts: Lucie at 10 h 30 for a gloss with Mira, and Hana at 11:15 for a cut and blow-dry with Mira. 12:15-13:00 stays open because nobody left fits 45 minutes. Then we wait for replies.",
+   "why": "Lucie and Hana are held and drafted; nobody remaining fits the 45-minute piece, so Odette must approve first."
+  }
+ },
+ "2f7feaa2be79330253aa90ed": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to 10:30 with Mira for her gloss."
+  }
+ },
+ "28b7922b0ae954d3addd94c1": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00. Hana's offer for Mira at 12:00 and Callum's offer for Jun at 15:00 are both out. Waiting for their replies.",
+   "why": "Noor is booked; Hana holds Mira 12:00-13:00 and Callum holds Jun 15:00, so we wait for answers."
+  }
+ },
+ "3268218e1a7eda11543eb9bd": {
+  "tool": "wait",
+  "args": {
+   "message": "Lucie is booked 10:30-11:15 with Mira. Mira 11:15-12:00 (45 min) stays open, as nobody waiting fits it. Waiting on Callum's reply for 12:00 and Noor's for 15:00 with Jun.",
+   "why": "Nobody fits 45 minutes; Callum and Noor offers are still out, so wait for their answers."
+  }
+ },
+ "4787a4883ab03641097064cf": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Jun at 15:00. Mira's gap is fully held: Noor at 10:30 and Hana at 12:00. Both offers are sent, so we are waiting for their replies.",
+   "why": "Nothing is free. Noor and Hana still have to answer their sent offers."
+  }
+ },
+ "60bab9d2c3e603b3efa6c325": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for her root colour."
+  }
+ },
+ "3fa9c885d9d2139fe008c9cc": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked with Mira 12:00-13:00. Noor's 10:30 offer for root colour is still out, and so is Callum's offer for Jun at 15:00. Odette has nothing to approve now. We wait for Noor and Callum to reply.",
+   "why": "Mira's gap is held in full: Hana booked, Noor pending. Callum's 15:00 with Jun is pending."
+  }
+ },
+ "a61ba9a64def3c71e39a8681": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 12:00, which fills the back half of the gap."
+  }
+ },
+ "092822cd0d64908e61bf9cbd": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "c6239ad4fc2f95c7dc4c1987": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10:30 gloss with Mira."
+  }
+ },
+ "03bda4d225ebdec52103dd14": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said yes to Mira at 10:30, which fills the gap with Hana at 12:00."
+  }
+ },
+ "fcc59519c1b30a8e1cb5df64": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "1b12ee73e1deaabeba1217af": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira is booked 11:00 with Hana and 12:00 with Callum. The 30 minutes at 10:30 stay open, because nobody on the waiting list has a service that short.",
+   "why": "Only 30 minutes remain at 10:30, and Lucie's 45-minute gloss is the shortest service waiting."
+  }
+ },
+ "46dd630ff2f441dcf92d9907": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira is booked 11:00-12:00 with Hana and 12:00-13:00 with Callum. The 30 minutes at 10:30 stay open because nobody waiting has a service that short. The shortest is Lucie's 45-minute gloss.",
+   "why": "Hana and Callum are booked; Lucie's 45-minute gloss is the shortest service and does not fit the 30 minutes."
+  }
+ },
+ "5a7636e5911265b6100148c9": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h and Noor with Mira at 10:30. Callum's 12:00 offer with Mira is sent and still held, so we are waiting for his reply.",
+   "why": "Noor is booked, but Callum still holds Mira 12:00-13:00 and has not answered."
+  }
+ },
+ "d0e1c64306a3975bbd3fcdb7": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "99b4428706c647d08610b60d": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 12:00, which fills the rest of the gap."
+  }
+ },
+ "57927e30378eaf93348d7bb3": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00, so I'm booking him."
+  }
+ },
+ "45c4e413f0e3530485e857dd": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:00 for her cut and blow-dry."
+  }
+ },
+ "6d34fef9ff2aa2acc94c71be": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:00 for a cut and blow-dry."
+  }
+ },
+ "3d5c5f33164e7e62d067fd46": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00 and Geneviève with Jun at 15 h. Noor's hold on Mira at 10:30 is still open and her offer is sent, so we wait for her reply.",
+   "why": "Noor still holds Mira 10:30; waiting for her answer to the resent offer."
+  }
+ },
+ "5e81c19c84a2ea5135f4c5a6": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "b6b7ef1b77f47d6ce4b4e3d0": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Mira at 12:00 for his cut and blow-dry."
+  }
+ },
+ "451142c94e8299994747aca6": {
+  "tool": "book",
+  "args": {
+   "client": "genevieve",
+   "why": "Geneviève clearly said yes to Jun at 15 h, the time she asked for."
+  }
+ },
+ "34efaff9699708d007d2b8da": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked at 12:00 with Mira. Waiting for Hana's reply on Mira 11:00 and Noor's reply on Jun 15:00. Mira 10:30-11:00 stays open because nobody waiting fits 30 minutes. Nothing for Odette to decide now.",
+   "why": "Callum booked; Hana and Noor offers are out, and no one fits the 30 minutes."
+  }
+ },
+ "3a604dc7a6cce85c5a3dddcb": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at Mira 11:00. Mira 10:30-11:00 stays open because nobody waiting needs 30 minutes or less. Waiting for Callum's reply on 12:00 and Noor's reply on Jun 15:00. Odette has nothing to decide now.",
+   "why": "Hana booked; 30 minutes cannot fit anyone on the list; Callum and Noor have offers still out."
+  }
+ },
+ "59b28c39fc8889f2e1a2baf6": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor at 10:30 and Hana at 12:00 are booked. Waiting for Callum to answer his 15:00 offer with Jun, then I can close the gap.",
+   "why": "Callum still holds 15:00 with Jun, so close_gap was refused until he answers."
+  }
+ },
+ "8e804c791b6ba8ad2dcad1d0": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Jun at 15:00. Mira 10:30-11:00 is still open, but nobody waiting fits 30 minutes (Lucie's gloss needs 45). Waiting for replies from Hana (Mira 11:00) and Callum (Mira 12:00).",
+   "why": "Noor booked; no one fits Mira's 30-minute opening, so wait for Hana and Callum."
+  }
+ },
+ "f65851c22b1f0dae0ca85558": {
+  "tool": "wait",
+  "args": {
+   "message": "Lucie is booked at 10:30 with Mira. Hana's offer for 11:15 is still out, so we wait for her reply. 12:15-13:00 (45 min) stays empty because nobody left on the list fits it.",
+   "why": "Hana's reply is pending; nobody waiting fits the 45 minutes left at 12:15."
+  }
+ },
+ "123c74dc1700eb14480447c8": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10:30 gloss with Mira."
+  }
+ },
+ "b3dd26009240b8e0e73d726e": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 11:15 with Mira. Lucie's gloss offer at 10:30 is still out, so we wait for her reply. 12:15-13:00 (45 min) stays empty because nobody left fits it.",
+   "why": "Lucie's offer is pending; no one else fits 45 minutes, since Callum, Noor and Geneviève have had their one offer."
+  }
+ },
+ "b9d61b3b03b46f330755bd81": {
+  "tool": "wait",
+  "args": {
+   "message": "Lucie is booked 10:30 with Mira. Waiting for Hana's reply on 11:15. Nobody fits the last 45 minutes, 12:15-13:00.",
+   "why": "Hana's offer is still out; no one else fits 12:15-13:00."
+  }
+ },
+ "f671c1e446aaad096dcdc202": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:15 for her cut and blow-dry."
+  }
+ },
+ "5d197495c95b61f9d8ad56f5": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10 h 30 gloss with Mira."
+  }
+ },
+ "0307d809558c24e112b3f759": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum said a clear yes to Jun at 15:00 for a cut and blow-dry."
+  }
+ },
+ "f714bb10180b2aeade320cc5": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum and Noor are booked. Waiting for Lucie's reply on 10:30 with Mira. Mira 11:15-12:00 stays open, since nobody waiting fits 45 minutes.",
+   "why": "Lucie's offer is still out; no one else fits the 45-minute piece."
+  }
+ },
+ "554248a12f12e4c1e9fb54ae": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum and Lucie are booked with Mira. Mira 11:15-12:00 stays open, since nobody on the list fits 45 minutes. Waiting for Noor's reply on 15:00 with Jun.",
+   "why": "Noor's 15:00 offer with Jun is still out; nobody else fits Mira's 45 minutes."
+  }
+ },
+ "f33fe4496c10e867220c1da1": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 12:00, which fills the rest of the gap."
+  }
+ },
+ "dcd30c5367384925192ce02b": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to the 12:00 cut and blow-dry with Mira."
+  }
+ },
+ "52a8aa1714b899f7dfa1c0da": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30 for root colour."
+  }
+ },
+ "57991d73ae1914eb23db3b69": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to the 15:00 root colour with Jun."
+  }
+ },
+ "adc80203c446777c0473039a": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira at 10:30 and Geneviève with Jun at 15 h. Mira 12:00-13:00 is still held for Hana, whose offer was sent. Waiting for Hana's reply.",
+   "why": "Noor booked; Hana's hold fills the rest of the gap and she has not answered."
+  }
+ },
+ "15af6c5e13ba0593dbf24e27": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 12:00 for a cut and blow-dry."
+  }
+ },
+ "377d30aaed517f0a9cc85aa6": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Mira at 10:30; the 90-minute root colour ends 12:00, before her 12:15 pickup."
+  }
+ },
+ "088c2308cee6e42054489876": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum clearly said yes to Jun at 15:00 for his cut and blow-dry."
+  }
+ },
+ "3eeb0091bd70e75582e734d4": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked with Mira at 12:00 and Geneviève with Jun at 15 h. Mira 10:30-12:00 is still held for Noor, so we are waiting for her reply.",
+   "why": "Noor has not answered yet; her hold covers the last open part of the gap."
+  }
+ },
+ "bd90d926a056a0cef785eb5d": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor and Callum are booked. Lucie's 10:30 gloss offer is still out. Mira 11:15-12:00 stays open, since nobody waiting fits 45 min. Waiting for Lucie's reply.",
+   "why": "Only Lucie's offer is pending; nobody else fits the 45-minute remainder."
+  }
+ },
+ "9353778cae9c5c436ba1599b": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor (15:00 Jun) and Lucie (10:30 Mira) are booked. Callum's 12:00 offer is still out. Mira 11:15-12:00 stays open, nobody waiting fits 45 min. Waiting for Callum's reply.",
+   "why": "Callum's 12:00 offer is the only one still open; nobody on the list fits 45 minutes."
+  }
+ },
+ "c0030e6c15ed58ccd5fc3b6b": {
+  "tool": "wait",
+  "args": {
+   "message": "The gap is full: Noor is booked with Mira 10:30-12:00 and Hana with Mira 12:00-13:00. Geneviève's offer for Jun at 15 h is still out, so we wait for her answer. Odette has nothing to decide.",
+   "why": "Gap is filled by Noor and Hana; Geneviève's requested 15 h offer with Jun still awaits her reply."
+  }
+ },
+ "f39662ca256febcb8c2ef13a": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h and Hana with Mira 12:00-13:00. Noor's offer for Mira at 10:30 is still out. Waiting for her reply. Odette has nothing to decide.",
+   "why": "Noor's held 10:30 offer is the only open piece; Geneviève's booking changed nothing in the gap."
+  }
+ },
+ "19f2645af716441918ff6dde": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15 h and Noor with Mira 10:30-12:00. Hana's offer for Mira at 12:00 is sent, so nothing is free. Waiting for Hana's reply. Odette has nothing to decide.",
+   "why": "Hana's hold for 12:00 is the last open piece; waiting for her answer."
+  }
+ },
+ "925f5c3152c9dfe41074137e": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor 10:30-12:00 and Hana 12:00-13:00 are booked. Only Geneviève's offer for Jun at 15 h is still open, so we wait for her reply. Odette has nothing to decide.",
+   "why": "Gap is filled by Noor and Hana; Geneviève's Jun 15:00 offer is still pending."
+  }
+ },
+ "232e6f83a58b37f7a1106b10": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum (12:00) and Hana (11:00) are booked with Mira. Nobody waiting fits the last 10:30-11:00 piece, since the shortest service is Lucie's 45 minutes. Geneviève's offer for Jun at 15 h is still out, so we wait for her reply.",
+   "why": "Nobody fits Mira's 30 minutes; Geneviève's 15:00 offer with Jun is still unanswered."
+  }
+ },
+ "3b064fecc91d02fb6ddafcf5": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked at 15 h with Jun and Callum at 12:00 with Mira. Hana's offer for Mira 11:00 is still out, so we wait for her reply. Nobody waiting fits the 10:30-11:00 piece, since Lucie's gloss needs 45 minutes.",
+   "why": "Hana's reply is pending; no one fits the remaining 30 minutes."
+  }
+ },
+ "8c0c43204d44aad01270136a": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira 12:00-13:00 and Geneviève with Jun at 15:00. Hana's offer for Mira 11:00 is still pending. The 10:30-11:00 piece is too short for anyone waiting, because the shortest service is 45 minutes. Waiting for Hana's reply.",
+   "why": "Hana's reply is pending for Mira 11:00. Nobody waiting fits 30 minutes, so no further offers now."
+  }
+ },
+ "b6c073057450702042cfd939": {
+  "tool": "search_waiting_list",
+  "args": {
+   "max_minutes": 30,
+   "why": "Check whether anyone waiting needs 30 minutes or less for Mira's 10:30-11:00 piece."
+  }
+ },
+ "74469c5189b85c0197389c83": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira is booked: Hana 11:00-12:00 and Callum 12:00-13:00. The 10:30-11:00 piece stays empty because nobody waiting needs 30 minutes or less (Lucie needs 45). Geneviève's offer for Jun at 15 h is separate and still open.",
+   "why": "Hana and Callum are booked; nobody on the list fits the last 30 minutes."
+  }
+ },
+ "17dfc1362877dd436fdd3cc2": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève is booked with Jun at 15:00 and Hana with Mira 11:00-12:00. Still waiting on Callum's reply for Mira 12:00. The 10:30-11:00 piece stays empty because nobody waiting needs 30 minutes or less. Odette, nothing to approve now.",
+   "why": "Callum has not answered for Mira 12:00; nobody fits the 30-minute piece."
+  }
+ },
+ "851d02d599ee4f836d2ac3a9": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor clearly said yes to Jun 15:00 for her root colour."
+  }
+ },
+ "cf6383b8b75a122b5ff8fc92": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum said yes to Mira 12:00 cut and blow-dry."
+  }
+ },
+ "5fcc32d6a6742a785389deec": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana said a clear yes to Mira at 11:00."
+  }
+ },
+ "eab7e0a6d8be170c38a5140f": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to Mira at 11:00 for her cut and blow-dry."
+  }
+ },
+ "eae572ff2b4e66a934e770b9": {
+  "tool": "book",
+  "args": {
+   "client": "noor",
+   "why": "Noor said a clear yes to Jun 15:00 root colour, so book her."
+  }
+ },
+ "da8a4885618440734669e656": {
+  "tool": "book",
+  "args": {
+   "client": "callum",
+   "why": "Callum said a clear yes to Mira at 12:00 for his cut and blow-dry."
+  }
+ },
+ "a65923ad95b7e67f11c41115": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to the 11:15 cut and blow-dry with Mira."
+  }
+ },
+ "5f3f2b05d3a3e6965b4fad00": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10:30 gloss with Mira."
+  }
+ },
+ "95c36d586ef8bff44edff122": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Lucie is booked at 10:30 and Hana at 11:15, both with Mira. The last 45 minutes, 12:15-13:00, stay open because nobody waiting fits them.",
+   "why": "Lucie and Hana are booked. Nobody left fits 45 minutes: Callum had his offer, Noor and Amara need longer, Mira doesn't do curls."
+  }
+ },
+ "fc89f49e5be081d1edc68e00": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to 11:15 with Mira."
+  }
+ },
+ "91d305c037534096a55e680a": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira 10:30-12:00 and Callum is booked with Jun at 15:00. Mira's 12:00-13:00 is held for Hana, whose offer is out. Waiting for Hana's reply.",
+   "why": "Only Hana's hold on Mira 12:00 is still open, so we wait for her answer."
+  }
+ },
+ "e74e1fee82a7becb7a21a53a": {
+  "tool": "wait",
+  "args": {
+   "message": "Lucie is booked at 10:30 with Mira. Hana's offer for 11:15 is still out, so we wait for her reply. 12:15-13:00 (45 min) stays open because nobody left fits it.",
+   "why": "Lucie booked; Hana's offer pending; nobody on the list fits 45 minutes."
+  }
+ },
+ "3e9de398ed030c2dae07c57d": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana is booked at 11:15 with Mira. Waiting for Lucie's reply on the 10 h 30 gloss. 12:15-13:00 (45 min) stays open because nobody left fits it.",
+   "why": "Hana's booking leaves 45 minutes nobody fits; Lucie's offer is still pending."
+  }
+ },
+ "2f7a12bbc1f9e5df02a0cdf0": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Mira at 10:30 and Callum with Jun at 15:00. Mira's 12:00-13:00 is held for Hana, and her offer is already sent. We are waiting for Hana's reply. Odette has nothing to decide.",
+   "why": "Noor booked; Hana's 12:00 hold with Mira is the only piece left, awaiting her reply."
+  }
+ },
+ "062c15a9c6076e0bf390c7a0": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked 12:00-13:00 and Lucie 10:30-11:15 with Mira. Mira 11:15-12:00 stays open, since nobody waiting fits 45 minutes. Waiting on Noor's reply about 15:00 with Jun.",
+   "why": "Nobody fits the 45-minute piece; Noor's 15:00 offer with Jun is still unanswered."
+  }
+ },
+ "886b499ed413201b94c8ea15": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is full: Noor is booked 10:30-12:00 and Hana 12:00-13:00. Callum's separate offer with Jun at 15:00 is still out, waiting for his reply.",
+   "why": "Noor and Hana fill Mira's 10:30-13:00 gap; nobody else is needed."
+  }
+ },
+ "14fcf72974039e97d9c5aadf": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Jun at 15:00 and Hana with Mira at 12:00. Noor's 10:30 root colour offer is still out, so we are waiting for her reply.",
+   "why": "Noor still holds Mira 10:30-12:00 and has not answered yet."
+  }
+ },
+ "488c8a596a0ff78590676175": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked 15:00 with Jun and Lucie 10:30 with Mira. Mira 11:15-12:00 (45 min) stays open since nobody fits it. Waiting on Callum's reply for 12:00.",
+   "why": "Only Callum's 12:00 offer is outstanding; no one waiting fits 45 minutes."
+  }
+ },
+ "b669855e144ab927b32644c8": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is now full: Noor 10:30-12:00 and Hana 12:00-13:00 are both booked. Only Callum's offer for Jun at 15:00 is still out. Odette has nothing to approve. We wait for Callum's reply, then close the gap.",
+   "why": "Gap is filled, but Callum's 15:00 offer with Jun is still open and needs his answer."
+  }
+ },
+ "fa340c06b1f4e216a00e405e": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana (Mira 12:00) and Callum (Jun 15:00) are booked. Noor's 10:30 root colour offer with Mira is still out, held until 9:21. Odette has nothing to approve. We wait for Noor's reply.",
+   "why": "Noor still holds Mira 10:30-12:00 and has not answered; nothing else is free to offer."
+  }
+ },
+ "d1e168aaa9dd35fd6dcc7bd2": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève (Jun 15 h) and Callum (Mira 12:00) are booked. Waiting for Hana's reply on Mira 11:00. No one fits 10:30-11:00; shortest wait is 45 min.",
+   "why": "Hana's offer is pending; the 30-minute piece is too short for anyone waiting."
+  }
+ },
+ "602628f7a0906de322f71ac7": {
+  "tool": "wait",
+  "args": {
+   "message": "Geneviève (Jun 15:00) and Hana (Mira 11:00) are booked. Callum's offer for Mira 12:00 is still out, so waiting for his reply. Nobody on the list fits 10:30-11:00, since the shortest service is 45 minutes.",
+   "why": "Callum has not answered yet, and nobody waiting fits the 30-minute piece."
+  }
+ },
+ "5da09f5084fe75a92ceabf28": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana (11:00) and Callum (12:00) are booked with Mira. The 10:30-11:00 piece stays empty because nobody waiting needs 30 minutes or less. Waiting for Geneviève to answer about Jun at 15 h. Odette, nothing to approve now.",
+   "why": "Close was refused because Geneviève's Jun 15:00 hold is still open, so wait for her reply."
+  }
+ },
+ "3104cddaadbe2631c75a8dcc": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum (Mira 12:00) and Hana (Mira 11:00) are booked. Mira 10:30-11:00 stays open because nobody waiting fits 30 minutes. Waiting for Noor's reply on Jun 15:00. Nothing for Odette to decide now.",
+   "why": "Noor's offer for Jun 15:00 is still unanswered, and nobody fits the remaining 30 minutes."
+  }
+ },
+ "ca124cd5ca21da3903b6f759": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor is booked with Jun at 15:00 and Callum with Mira at 12:00. Waiting for Hana's reply on Mira 11:00. Mira 10:30-11:00 stays open because nobody waiting fits 30 minutes. Nothing for Odette to decide now.",
+   "why": "Hana's offer is still pending and nobody fits the remaining 30 minutes."
+  }
+ },
+ "7e66b24cf18d4e16ede8f897": {
+  "tool": "wait",
+  "args": {
+   "message": "Hana (Mira 11:00) and Noor (Jun 15:00) are booked. Mira 10:30-11:00 is still open, but nobody waiting fits 30 minutes: Lucie's gloss needs 45. Waiting for Callum's reply on Mira 12:00. Odette has nothing to decide now.",
+   "why": "Callum's offer for 12:00 is still unanswered, and no one fits the 30-minute opening."
+  }
+ },
+ "d869d9793f5d7631277a0dc5": {
+  "tool": "wait",
+  "args": {
+   "message": "Callum is booked with Mira at 12:00 and Noor with Jun at 15:00. Mira 10:30-11:00 stays open because nobody waiting fits 30 minutes. Waiting for Hana's reply about 11:00.",
+   "why": "Only Hana's answer is outstanding; no waiting client fits the 30-minute piece."
+  }
+ },
+ "786f12cd9135a91c3871e713": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira is booked 11:00-13:00 with Hana and Callum. Mira 10:30-11:00 stays open because nobody waiting fits 30 minutes. Noor's offer for Jun at 15:00 is still waiting for her reply.",
+   "why": "Hana and Callum are booked; no one on the list fits Mira's last 30 minutes."
+  }
+ },
+ "a264984e9d3e29d7fd1a4da5": {
+  "tool": "wait",
+  "args": {
+   "message": "Noor and Hana are booked. Mira 10:30-11:00 is still open, and nobody on the list fits 30 minutes, because Lucie's gloss needs 45. Waiting for Callum's reply about Mira at 12:00.",
+   "why": "Callum's offer for Mira at 12:00 is unanswered, and nobody fits the 30-minute opening."
+  }
+ },
+ "ad230b4a77e7c205b0a1f37a": {
+  "tool": "book",
+  "args": {
+   "client": "hana",
+   "why": "Hana clearly said yes to 11:15 with Mira, which is held for her."
+  }
+ },
+ "cf65c8e9f880c5f71b9de9eb": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira is booked with Lucie at 10:30 (gloss) and Hana at 11:15 (cut and blow-dry). 12:15-13:00 stays empty because nobody left fits 45 minutes. Callum and Noor already had their one offer, and Amara needs curls, which Mira doesn't do.",
+   "why": "Lucie and Hana are booked; nobody remaining fits the 45-minute piece with Mira."
+  }
+ },
+ "9af062700389af4afccded2a": {
+  "tool": "book",
+  "args": {
+   "client": "lucie",
+   "why": "Lucie clearly said yes to the 10 h 30 gloss with Mira."
+  }
+ },
+ "267b451c73f6c6952722b4f4": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is mostly filled: Lucie at 10:30 (gloss) and Hana at 11:15 (cut and blow-dry) are booked. 12:15-13:00 (45 min) stays empty because nobody left fits it. Callum and Noor have already had their one offer, and Amara needs curls, which Mira doesn't do.",
+   "why": "Lucie and Hana are booked; no remaining person fits the 45 minutes from 12:15."
+  }
+ },
+ "5a050be8562e7b6808901cca": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira is booked 10:30-12:15: Lucie at 10:30 for gloss, Hana at 11:15 for cut and blow-dry. Nobody else fits 12:15-13:00, so it stays open.",
+   "why": "Lucie and Hana booked; nobody remaining fits 45 minutes with Mira at 12:15."
+  }
+ },
+ "00254e03d0ef358575b24c78": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira's gap is full: Noor is booked 10:30-12:00 and Hana 12:00-13:00. Callum's offer for Jun at 15:00 is still out. Waiting for his reply, then I can close.",
+   "why": "Gap is full; Callum's Jun 15:00 hold is still open, so close_gap was refused until he answers."
+  }
+ },
+ "6c7faba9b9eee4577d56a8d0": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Lucie is booked 10:30-11:15 and Hana 11:15-12:15 with Mira. 12:15-13:00 stays open because nobody left fits 45 minutes.",
+   "why": "Lucie and Hana booked; Callum, Noor and Amara cannot fit 45 minutes with Mira, others are too long or unavailable."
+  }
+ },
+ "3363978a9b3b0b507261e08e": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Lucie (10:30 gloss) and Hana (11:15 cut) are booked with Mira. 12:15-13:00 stays empty: nobody left fits 45 minutes, and Callum and Noor have had their one offer.",
+   "why": "Lucie and Hana booked; nobody else fits the 45 minutes left."
+  }
+ },
+ "dc49951baacc560ec18528e2": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Mira's gap is mostly filled: Lucie at 10:30 for a gloss and Hana at 11:15 for a cut and blow-dry are both booked. 12:15-13:00 stays open because nobody left fits it. Callum, Noor and Geneviève have each had their one offer. Amara needs curls, which Mira does not do. Beatrix is only free after work.",
+   "why": "Lucie and Hana are booked. Nobody left fits the 45 minutes at 12:15."
+  }
+ },
+ "97d21fa8615b6057361c97ac": {
+  "tool": "wait",
+  "args": {
+   "message": "Mira is booked 11:00-13:00 with Hana and Callum. Mira 10:30-11:00 stays open because nobody waiting fits 30 minutes. Waiting for Noor's reply on Jun at 15:00. Odette has nothing to decide now.",
+   "why": "Close_gap was refused while Noor's Jun 15:00 hold is open; her reply is needed first."
+  }
+ },
+ "0ba3390c5cec6b1529c9ff8d": {
+  "tool": "close_gap",
+  "args": {
+   "message": "Lucie (10 h 30 gloss) and Hana (11:15 cut) are booked with Mira. 12:15-13:00 stays open: nobody left fits 45 minutes, and Callum, Noor and Geneviève have had their one offer.",
+   "why": "Lucie and Hana are booked; nobody remaining fits the 45-minute piece."
+  }
+ }
+}

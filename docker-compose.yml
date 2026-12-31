@@ -1,0 +1,16 @@
+# Local Postgres. Data lives in the named volume, so it survives restarts.
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: booking-agent-db
+    environment:
+      POSTGRES_USER: salon
+      POSTGRES_PASSWORD: salon_local_only
+      POSTGRES_DB: salon
+    ports:
+      - "127.0.0.1:5445:5432"
+    volumes:
+      - booking-data:/var/lib/postgresql/data
+      - ./db:/docker-entrypoint-initdb.d:ro  # runs once, on an empty database
+volumes:
+  booking-data:

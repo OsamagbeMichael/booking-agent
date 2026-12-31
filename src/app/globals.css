@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Powder blue so browns, coppers and golds stand out. Jar blue, the comb jar on every salon counter, only ever means "waiting for a person". */
+@theme {
+  --color-ground: #cfe0eb;
+  --color-paper: #f3f8fb;
+  --color-ink: #13202c;
+  --color-soft: #3b4f5f;
+  --color-jar: #0a4fb8;
+  --color-cut: #a3271f;
+  --font-sans: var(--font-ysabeau), system-ui, sans-serif;
+}
+
+html { background: var(--color-ground); accent-color: var(--color-jar); }
+body { color: var(--color-ink); font-size: 1.125rem; line-height: 1.45; font-variant-numeric: lining-nums; }
+button, input, textarea { font: inherit; }
+::selection { background: var(--color-jar); color: #fff; }
+textarea, input { caret-color: var(--color-jar); }
+:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 4px; }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1400px] px-4 sm:px-8; }
+  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-lg px-5 text-lg font-semibold transition-[background-color,scale] duration-150 active:scale-[0.98] disabled:cursor-default disabled:opacity-60; }
+  .btn-main { @apply bg-jar text-white hover:bg-[#083f94]; }
+  .btn-quiet { @apply bg-ink/10 hover:bg-ink/18; }
+  .field { @apply w-full rounded-lg border border-ink/50 bg-white px-3 py-2.5; }
+}
+
+.visit:hover, .visit:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .now { transition: top 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .arrive { animation: arrive 0.32s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+}
+@keyframes arrive { from { opacity: 0; transform: translateY(8px); } }
