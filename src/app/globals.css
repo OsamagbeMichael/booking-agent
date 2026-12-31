@@ -1,35 +1,64 @@
 @import "tailwindcss";
 
-/* Powder blue so browns, coppers and golds stand out. Jar blue, the comb jar on every salon counter, only ever means "waiting for a person". */
+/* Tomato is the salon. Pink is the owner's side, where she reads and answers. Burgundy is the cape. Cream clips mean "held for someone". */
 @theme {
-  --color-ground: #cfe0eb;
-  --color-paper: #f3f8fb;
-  --color-ink: #13202c;
-  --color-soft: #3b4f5f;
-  --color-jar: #0a4fb8;
-  --color-cut: #a3271f;
+  --color-tomato: #ee3c18;
+  --color-pink: #ffd3e3;
+  --color-cape: #8f1030;
+  --color-ink: #1b0b12;
+  --color-soft: #5a3040;
+  --color-cream: #fff3ea;
+  --color-gold: #ffd15c;
+  --color-cut: #a3120c;
   --font-sans: var(--font-ysabeau), system-ui, sans-serif;
+  --font-display: var(--font-shrikhand), Georgia, serif;
 }
 
-html { background: var(--color-ground); accent-color: var(--color-jar); }
+html { background: var(--color-tomato); accent-color: var(--color-ink); }
 body { color: var(--color-ink); font-size: 1.125rem; line-height: 1.45; font-variant-numeric: lining-nums; }
-button, input, textarea { font: inherit; }
-::selection { background: var(--color-jar); color: #fff; }
-textarea, input { caret-color: var(--color-jar); }
-:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 4px; }
+@layer base { button, input, textarea { font: inherit; } }
+::selection { background: var(--color-ink); color: var(--color-pink); }
+textarea, input { caret-color: var(--color-cape); }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
 
 @layer components {
-  .wrap { @apply mx-auto w-full max-w-[1400px] px-4 sm:px-8; }
-  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-lg px-5 text-lg font-semibold transition-[background-color,scale] duration-150 active:scale-[0.98] disabled:cursor-default disabled:opacity-60; }
-  .btn-main { @apply bg-jar text-white hover:bg-[#083f94]; }
-  .btn-quiet { @apply bg-ink/10 hover:bg-ink/18; }
-  .field { @apply w-full rounded-lg border border-ink/50 bg-white px-3 py-2.5; }
+  .wrap { @apply mx-auto w-full max-w-[1500px] px-4 sm:px-8 lg:px-12; }
+  .title { @apply font-display text-[2.6rem] leading-[1.02] text-balance sm:text-6xl; }
+  .ask { @apply font-display text-4xl leading-[1.05] text-balance; }
+  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full px-6 text-lg font-bold transition-[background-color,scale] duration-150 active:scale-[0.98] disabled:cursor-default disabled:opacity-60; }
+  .btn-main { @apply bg-ink text-pink hover:bg-cape focus-visible:outline-ink; }
+  .btn-quiet { @apply bg-ink/12 hover:bg-ink/20; }
+  .field { @apply w-full rounded-2xl border-2 border-ink/60 bg-cream px-4 py-3; }
 }
 
-.visit:hover, .visit:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+/* The poster keeps its shape: as tall as the screen when that fits, never so short that the words touch the button. */
+.poster { position: relative; overflow: hidden; }
+.poster-words { background: var(--color-cape); color: var(--color-pink); padding: 0.25rem 1rem 1.75rem; margin-top: -1px; }
+.poster-words .btn-main { background: var(--color-pink); color: var(--color-ink); }
+.poster-words .btn-main:hover { background: var(--color-cream); }
+@media (min-width: 48rem) {
+  .poster { height: max(min(100svh, 62.5vw), 55vw); }
+  .poster-words { position: absolute; left: 4vw; top: 41.2vw; padding: 0; background: none; color: var(--color-ink); max-width: 43vw; }
+  .poster-words .btn-main { background: var(--color-ink); color: var(--color-pink); }
+  .poster-words .btn-main:hover { background: var(--color-cape); color: var(--color-pink); }
+}
+
+.visit:hover, .visit:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
 @media (prefers-reduced-motion: no-preference) {
   .now { transition: top 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .arrive { animation: arrive 0.32s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+  /* One snip, one falling lock, then the page holds still. Pointing at the button makes the scissors ready again. */
+  .blade-a { animation: snip-a 0.55s 0.9s cubic-bezier(0.7, 0, 0.3, 1); }
+  .blade-b { animation: snip-b 0.55s 0.9s cubic-bezier(0.7, 0, 0.3, 1); }
+  .cut-off { animation: drop 1.5s 1.15s cubic-bezier(0.5, 0, 0.9, 0.5) forwards; }
+  .poster:has(.btn-main:hover) .blade-a, .cutting .blade-a { animation: ready-a 0.5s ease-in-out infinite alternate; }
+  .poster:has(.btn-main:hover) .blade-b, .cutting .blade-b { animation: ready-b 0.5s ease-in-out infinite alternate; }
 }
+@media (prefers-reduced-motion: reduce) { .cut-off { display: none; } }
 @keyframes arrive { from { opacity: 0; transform: translateY(8px); } }
+@keyframes snip-a { 45% { transform: rotate(13deg); } }
+@keyframes snip-b { 45% { transform: rotate(-13deg); } }
+@keyframes ready-a { to { transform: rotate(9deg); } }
+@keyframes ready-b { to { transform: rotate(-9deg); } }
+@keyframes drop { 70% { opacity: 1; } to { opacity: 0; transform: translate(1.5%, 45%) rotate(5deg); } }

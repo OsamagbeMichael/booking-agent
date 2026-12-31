@@ -15,7 +15,7 @@ export function Panel({ world, busy, act }: Props) {
   const drafts = held.filter((v) => v.stage === 'draft'), answered = held.filter((v) => v.stage === 'answered'), sent = held.filter((v) => v.stage === 'sent')
 
   if (gap.state === 'closed') return <Closed world={world} busy={busy} act={act} />
-  if (gap.state === 'working') return <h2 className="text-3xl leading-tight font-bold text-balance" aria-live="polite">The agent is working on it</h2>
+  if (gap.state === 'working') return <h2 className="ask" aria-live="polite">The agent is working on it</h2>
   if (drafts.length || answered.length) return (
     <div className="space-y-6">
       {answered.map((v) => <Question key={v.id} visit={v} message={gap.message} busy={busy} act={act} />)}
@@ -35,7 +35,7 @@ function Approve({ drafts, busy, act }: { drafts: Visit[]; busy: boolean; act: A
   const label = drafts.length === 1 ? 'Yes, send it' : drafts.length === 2 ? 'Yes, send both' : `Yes, send all ${drafts.length}`
   return (
     <form onSubmit={(e) => { e.preventDefault(); act({ do: 'approve', edits }) }}>
-      <h2 className="text-3xl leading-tight font-bold text-balance">{salon.owner}, {drafts.length === 1 ? `offer it to ${first(drafts[0].name)}?` : 'offer these times?'}</h2>
+      <h2 className="ask">{salon.owner}, {drafts.length === 1 ? `offer it to ${first(drafts[0].name)}?` : 'offer these times?'}</h2>
       {drafts.map((v) => (
         <div key={v.id} className="mt-5">
           <div className="flex items-baseline justify-between gap-3">
@@ -58,8 +58,8 @@ function Phone({ visit: v, world, busy, act }: Props & { visit: Visit }) {
   const send = (words: string) => act({ do: 'reply', client: v.clientId, text: words })
   return (
     <div>
-      <h2 className="text-3xl leading-tight font-bold">Now you are {name}</h2>
-      <p lang={client.lang} className="mt-4 rounded-2xl rounded-bl-sm bg-white px-4 py-3 text-pretty">{v.text}</p>
+      <h2 className="ask">Now you are {name}</h2>
+      <p lang={client.lang} className="mt-4 rounded-3xl rounded-bl-sm bg-cream px-5 py-4 text-xl text-pretty">{v.text}</p>
       <p className="mt-1.5 text-base text-soft">{salon.name}, {salon.phone}. Held until {clock12(v.expires!)}. Reply STOP to end messages.</p>
       <div className="mt-4 flex flex-wrap gap-2">
         {(Object.keys(quickReplies) as QuickReply[]).map((k) => (
@@ -77,7 +77,7 @@ function Phone({ visit: v, world, busy, act }: Props & { visit: Visit }) {
 function Question({ visit: v, message, busy, act }: { visit: Visit; message: string | null; busy: boolean; act: Act }) {
   return (
     <div>
-      <h2 className="text-3xl leading-tight font-bold text-balance">{salon.owner}, this one is yours to decide</h2>
+      <h2 className="ask">{salon.owner}, this one is yours to decide</h2>
       <p className="mt-3 text-pretty">{first(v.name)} wrote: “{v.reply}”</p>
       <p className="mt-2 text-pretty text-soft">{message}</p>
       <div className="mt-4 grid grid-cols-2 gap-2">
@@ -93,9 +93,9 @@ function Closed({ world, busy, act }: Props) {
   const booked = world.visits.filter((v) => v.run === gap.id && v.state === 'booked').sort((a, b) => a.start - b.start)
   return (
     <div>
-      <h2 className="text-3xl leading-tight font-bold text-balance">{booked.length ? 'The chair is booked again' : 'Nobody could take it'}</h2>
+      <h2 className="ask">{booked.length ? 'The chair is booked again' : 'Nobody could take it'}</h2>
       {booked.length > 0
-        ? <ul className="mt-3 space-y-1">{booked.map((v) => <li key={v.id}><b>{v.name}</b>, {clock12(v.start)} with {chairById(v.chair)!.name}, {services[v.service].en.toLowerCase()}</li>)}</ul>
+        ? <ul className="mt-3 space-y-1">{booked.map((v) => <li key={v.id}><b className="font-bold">{v.name}</b>, {clock12(v.start)} with {chairById(v.chair)!.name}, {services[v.service].en.toLowerCase()}</li>)}</ul>
         : <p className="mt-3 text-pretty">{gap.message}</p>}
       {filled !== null && <p className="mt-2">{filled} of {gap.end - gap.start} minutes filled.</p>}
       <p className="mt-4 text-pretty">Pick any later visit in the day to cancel it, and the agent starts again.</p>

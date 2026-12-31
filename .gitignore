@@ -12,3 +12,6 @@ DEPLOY.md
 HOW-IT-FITS.md
 tools/last-*.txt
 video/
+
+# Only for this Mac: it names this project's own database server.
+tools/make-address.mjs

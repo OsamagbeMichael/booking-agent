@@ -27,7 +27,7 @@ export const Length = memo(function Length({ visit, mode, seed }: { visit: Pick<
   }, [mode])
   const tone = toneOf(visit.name)
   return (
-    <g ref={g} opacity={mode === 'held' ? 0.28 : 1}>
+    <g ref={g} opacity={mode === 'held' ? 0.4 : 1}>
       <path className="mass" d={mass(visit.start, visit.end, seed, 38)} fill={tone[0]} />
       {Array.from({ length: STRANDS }, (_, i) => (
         <path key={i} className="strand" d={strand(i, visit.start, visit.end, seed, 38)} pathLength={1} fill="none" stroke={shade(i, tone)}
@@ -56,8 +56,8 @@ export function Clips({ from, to, seed }: { from: number; to: number; seed: numb
         const x = MID + sway(t, seed)
         return (
           <g key={t}>
-            <rect x={x - 40} y={t - 3.4} width={80} height={6.8} rx={3.4} className="fill-jar" />
-            <circle cx={x + 33} cy={t} r={1.5} className="fill-ground" />
+            <rect x={x - 40} y={t - 4.5} width={80} height={9} rx={4.5} className="fill-cream" />
+            <circle cx={x + 33} cy={t} r={1.5} className="fill-cape" />
           </g>
         )
       })}

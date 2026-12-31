@@ -17,15 +17,16 @@ export default async function Page() {
   const started = !!saved?.gap
   return (
     <>
-      <header className="wrap flex items-baseline justify-between pt-5"><p className="text-2xl font-bold tracking-tight">{salon.name}</p><p>Hair salon, Ottawa</p></header>
       <Day first={started ? saved : newDay()} started={started}>
-        <section className="mt-16">
-          <h2 className="text-3xl font-bold">Who does what</h2>
-          <dl className="mt-4 grid gap-6 md:grid-cols-3 md:gap-10">{parts.map(([who, what]) => <div key={who}><dt className="text-xl font-bold">{who}</dt><dd className="mt-1 text-pretty">{what}</dd></div>)}</dl>
-        </section>
-        <Score />
+        <div className="bg-ink text-pink">
+          <Score />
+          <section className="wrap pb-16 sm:pb-24">
+            <h2 className="title">Who does what</h2>
+            <dl className="mt-8 grid gap-8 md:grid-cols-3 md:gap-12">{parts.map(([who, what]) => <div key={who}><dt className="font-display text-2xl text-gold">{who}</dt><dd className="mt-2 text-pretty">{what}</dd></div>)}</dl>
+          </section>
+        </div>
       </Day>
-      <footer className="wrap pb-10 text-soft">{salon.name} and its clients are invented, and nothing is really sent. A Bytes and Blueprints demo.</footer>
+      <footer className="bg-ink text-pink"><p className="wrap pb-10">{salon.name} and its clients are invented, and nothing is really sent. A Bytes and Blueprints demo.</p></footer>
     </>
   )
 }

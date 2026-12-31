@@ -12,7 +12,7 @@ await page.goto(url)
 // The caption sits below the top 18% and away from the right edge, where Instagram puts its own buttons.
 await page.addStyleTag({ content: `
   header, nextjs-portal { display: none !important } html { scroll-padding-top: 312px; scrollbar-width: none } body { padding-top: 312px; padding-bottom: 500px }
-  #cap { position: fixed; inset: 0 0 auto; height: 306px; z-index: 9; background: var(--color-ground); padding: 172px 76px 0 16px; font-size: 36px; line-height: 1.08; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance }
+  #cap { position: fixed; inset: 0 0 auto; height: 306px; z-index: 9; background: var(--color-tomato); padding: 172px 76px 0 16px; font-size: 36px; line-height: 1.08; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance }
   .tap { outline: 5px solid var(--color-ink) !important; outline-offset: 3px }` })
 await page.evaluate(() => document.body.insertAdjacentHTML('beforeend', '<div id="cap"></div>'))
 
@@ -31,7 +31,7 @@ const ready = (text) => page.getByRole('heading', { name: text }).first().waitFo
 await say('9:02. A client cancels.'); await wait(400)
 await cdp.send('Page.startScreencast', { format: 'jpeg', quality: 92, maxWidth: 1080, maxHeight: 1920 })
 await wait(1500)
-await tap('Cancel Nadia’s 10:30'); await scroll(0); await wait(1500)
+await tap('Find someone for 10:30'); await scroll(0); await wait(1500)
 await say('150 minutes, gone. An AI agent looks for who could come.')
 await ready('offer it to Geneviève?'); await scroll(0); await wait(1200)
 await say('It says why it chose her. Nothing goes out until the owner says yes.'); await page.getByRole('heading', { name: 'offer it to' }).evaluate((h) => h.scrollIntoView({ behavior: 'smooth' })); await wait(4200)

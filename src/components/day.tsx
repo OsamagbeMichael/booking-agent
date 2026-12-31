@@ -5,6 +5,7 @@ import { live, type Visit, type World } from '@/lib/rules'
 import { FIRST_CANCEL, salon } from '@/lib/salon'
 import { Book } from './book'
 import { Panel } from './panel'
+import { Poster } from './poster'
 import { Steps } from './steps'
 import { WaitingList } from './waiting-list'
 
@@ -41,7 +42,7 @@ export function Day({ first, started, children }: { first: World; started: boole
     try {
       if (body.do === 'start') {
         setFalling([]); setGrowing(new Set())
-        show(await send(body), true); setOpen(true)
+        show(await send(body), true); setOpen(true); scrollTo(0, 0)
         show(await send({ do: 'cancel', ...FIRST_CANCEL }))
       } else show(await send(body))
     } catch (e) { setError((e as Error).message) } finally { setBusy(false) }
@@ -64,32 +65,43 @@ export function Day({ first, started, children }: { first: World; started: boole
     panel.current?.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
   }, [open, state, seen])
 
+  const failed = error && (
+    <div role="alert" className="mt-5 font-bold">
+      <p>{error}</p>
+      <button type="button" className="btn btn-quiet mt-2" onClick={() => (error.startsWith('Start') ? act({ do: 'start' }) : setError(null))}>{error.startsWith('Start') ? 'Start again' : 'Try again'}</button>
+    </div>
+  )
+
+  if (!open || !world.gap) return (
+    <main>
+      <Poster cutting={busy}>
+        <p className="text-2xl leading-tight font-bold text-balance md:text-[max(1.1rem,2.15vw)]">Mira’s chair is empty from 10:30 to 1:00.</p>
+        <p className="text-2xl leading-tight md:text-[max(1.1rem,2.15vw)]">Nine people are waiting. Who fits?</p>
+        <button type="button" className="btn btn-main mt-5 min-h-14 w-full text-xl md:mt-[1.6vw] md:w-auto md:px-[2.2vw] md:py-[1vw] md:text-[max(1.1rem,1.7vw)]" disabled={busy} onClick={() => act({ do: 'start' })}>{busy ? 'Opening the salon' : 'Find someone for 10:30'}</button>
+        <p className="mt-3 font-bold md:text-[max(0.95rem,1.2vw)] md:whitespace-nowrap">This is a demo business I created. The system is real. Try it.</p>
+        {failed}
+      </Poster>
+      <p className="absolute top-4 right-[3vw] hidden font-display text-[2.4vw] leading-none md:block">{salon.name}</p>
+      <WaitingList world={world} />
+      {children}
+    </main>
+  )
+
   return (
-    <main className="wrap pt-5 pb-10 sm:pt-8">
-      <div className="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,1fr)_25rem] xl:grid-cols-[minmax(0,1fr)_27rem]">
-        <div className={open ? 'order-1' : 'order-2 lg:order-1'}>
-          <Book world={world} growing={growing} falling={falling} onCancel={open && state === 'closed' && !busy ? (v) => act({ do: 'cancel', chair: v.chair, start: v.start }) : undefined} />
+    <main>
+      <div className="grid lg:grid-cols-[minmax(0,1fr)_27rem] xl:grid-cols-[minmax(0,1fr)_29rem]">
+        <div className="px-4 pt-4 pb-10 sm:px-8 lg:pl-12">
+          <h1 className="mb-6 font-display text-2xl leading-none">{salon.name}</h1>
+          <Book world={world} growing={growing} falling={falling} onCancel={state === 'closed' && !busy ? (v) => act({ do: 'cancel', chair: v.chair, start: v.start }) : undefined} />
         </div>
-        <div ref={panel} className={`scroll-mt-4 ${open ? 'order-2' : 'order-1 lg:order-2'}`}>
-          {open && world.gap ? <Panel world={world} busy={busy} act={act} /> : (
-            <div className="lg:pt-6">
-              <h1 className="text-5xl leading-[1.02] font-bold tracking-[-0.02em] text-balance sm:text-6xl">A client cancels. Who gets the chair?</h1>
-              <p className="mt-5 text-xl text-pretty">You are {salon.owner}, and your hands are in someone’s hair. An AI agent finds who could come instead, tells you why, and asks you once.</p>
-              <p className="mt-3 text-pretty text-soft">This is a demo business I created. The system is real. Try it.</p>
-              <button type="button" className="btn btn-main mt-6 min-h-14 w-full text-xl" disabled={busy} onClick={() => act({ do: 'start' })}>{busy ? 'Opening the salon' : 'Cancel Nadia’s 10:30'}</button>
-            </div>
-          )}
-          {error && (
-            <div role="alert" className="mt-5 text-cut">
-              <p className="font-semibold">{error}</p>
-              <button type="button" className="btn btn-quiet mt-2 text-ink" onClick={() => (error.startsWith('Start') ? act({ do: 'start' }) : setError(null))}>{error.startsWith('Start') ? 'Start again' : 'Try again'}</button>
-            </div>
-          )}
-          {open && world.log.length > 0 && (
-            <section className="mt-8 border-t border-ink/25 pt-5">
-              <h2 className="mb-3 text-xl font-bold">What the agent did, and why</h2>
+        <div ref={panel} className="bg-pink px-4 pt-8 pb-12 sm:px-8 lg:min-h-svh lg:px-10">
+          <Panel world={world} busy={busy} act={act} />
+          {failed && <div className="text-cut">{failed}</div>}
+          {world.log.length > 0 && (
+            <section className="mt-10">
+              <h2 className="mb-4 font-display text-2xl">What the agent did, and why</h2>
               <Steps world={world} />
-              {world.log.some((l) => l.recorded) && <p className="mt-4 text-base text-pretty text-soft">The AI chose the steps on this path before launch, and they are replayed here. When you write your own answer, the AI chooses live, or fixed rules do if it is away.</p>}
+              {world.log.some((l) => l.recorded) && <p className="mt-6 text-base text-pretty text-soft">The AI chose the steps on this path before launch, and they are replayed here. When you write your own answer, the AI chooses live, or fixed rules do if it is away.</p>}
             </section>
           )}
         </div>

@@ -4,8 +4,8 @@ import { CLOSES, OPENS } from './salon'
 export const TALL = CLOSES - OPENS
 export const STRANDS = 30, MID = 50
 
-/** Eight natural hair tones, light to dark for each strand. A person keeps theirs all day. */
-const tones = [['#2a1c19', '#4a322b'], ['#59301f', '#80492f'], ['#8a4526', '#b0653a'], ['#b8612b', '#dc8a4a'], ['#b9822f', '#dcae5c'], ['#7d818b', '#b4b8c0'], ['#1f1d26', '#3d3a49'], ['#6f4a2c', '#9b7048']]
+/** Eight loud dyes, dark and light for each strand. None is close to the tomato behind them. A person keeps theirs all day. */
+const tones = [['#1c0d14', '#4a2734'], ['#3a1a63', '#7044b0'], ['#5c0a22', '#a82049'], ['#e9c9a8', '#fff3ea'], ['#ff8fbd', '#ffd6e5'], ['#e8a317', '#ffd15c'], ['#161a45', '#3b46a0'], ['#3f1710', '#8a3a1e']]
 export const toneOf = (name: string) => tones[[...name].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 997, 7) % tones.length]
 
 /** The same curve for the whole lock, so neighbouring visits join up. */
